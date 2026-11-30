@@ -11651,6 +11651,46 @@
       "fixtureName": "バースデーアーチ '26（彰人）"
     },
     {
+      "id": 1522,
+      "craftTargetId": 1522,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1522,
+      "fixtureName": "バースデーケーキ '26（雫）"
+    },
+    {
+      "id": 1523,
+      "craftTargetId": 1523,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1523,
+      "fixtureName": "バースデーバルーン '26（雫）"
+    },
+    {
+      "id": 1524,
+      "craftTargetId": 1524,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1524,
+      "fixtureName": "バースデーブーケ '26（雫）"
+    },
+    {
+      "id": 1525,
+      "craftTargetId": 1525,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1525,
+      "fixtureName": "バースデーネームブロック '26（雫）"
+    },
+    {
+      "id": 1526,
+      "craftTargetId": 1526,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1526,
+      "fixtureName": "バースデーアーチ '26（雫）"
+    },
+    {
       "id": 1632,
       "craftTargetId": 1632,
       "isEnableSketch": true,
@@ -13577,6 +13617,150 @@
       "isObtainedByConvert": false,
       "fixtureId": 1883,
       "fixtureName": "[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L"
+    },
+    {
+      "id": 1909,
+      "craftTargetId": 1909,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1909,
+      "fixtureName": "[リミテッドスタイル vol.5] 一歌のぬいぐるみ/S"
+    },
+    {
+      "id": 1910,
+      "craftTargetId": 1910,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1910,
+      "fixtureName": "[リミテッドスタイル vol.5] 一歌のぬいぐるみ/M"
+    },
+    {
+      "id": 1911,
+      "craftTargetId": 1911,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1911,
+      "fixtureName": "[リミテッドスタイル vol.5] 一歌のぬいぐるみ/L"
+    },
+    {
+      "id": 1912,
+      "craftTargetId": 1912,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1912,
+      "fixtureName": "[リミテッドスタイル vol.5] 遥のぬいぐるみ/S"
+    },
+    {
+      "id": 1913,
+      "craftTargetId": 1913,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1913,
+      "fixtureName": "[リミテッドスタイル vol.5] 遥のぬいぐるみ/M"
+    },
+    {
+      "id": 1914,
+      "craftTargetId": 1914,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1914,
+      "fixtureName": "[リミテッドスタイル vol.5] 遥のぬいぐるみ/L"
+    },
+    {
+      "id": 1915,
+      "craftTargetId": 1915,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1915,
+      "fixtureName": "[リミテッドスタイル vol.5] こはねのぬいぐるみ/S"
+    },
+    {
+      "id": 1916,
+      "craftTargetId": 1916,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1916,
+      "fixtureName": "[リミテッドスタイル vol.5] こはねのぬいぐるみ/M"
+    },
+    {
+      "id": 1917,
+      "craftTargetId": 1917,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1917,
+      "fixtureName": "[リミテッドスタイル vol.5] こはねのぬいぐるみ/L"
+    },
+    {
+      "id": 1918,
+      "craftTargetId": 1918,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1918,
+      "fixtureName": "[リミテッドスタイル vol.5] 寧々のぬいぐるみ/S"
+    },
+    {
+      "id": 1919,
+      "craftTargetId": 1919,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1919,
+      "fixtureName": "[リミテッドスタイル vol.5] 寧々のぬいぐるみ/M"
+    },
+    {
+      "id": 1920,
+      "craftTargetId": 1920,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1920,
+      "fixtureName": "[リミテッドスタイル vol.5] 寧々のぬいぐるみ/L"
+    },
+    {
+      "id": 1921,
+      "craftTargetId": 1921,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1921,
+      "fixtureName": "[リミテッドスタイル vol.5] 絵名のぬいぐるみ/S"
+    },
+    {
+      "id": 1922,
+      "craftTargetId": 1922,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1922,
+      "fixtureName": "[リミテッドスタイル vol.5] 絵名のぬいぐるみ/M"
+    },
+    {
+      "id": 1923,
+      "craftTargetId": 1923,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1923,
+      "fixtureName": "[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L"
+    },
+    {
+      "id": 1924,
+      "craftTargetId": 1924,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1924,
+      "fixtureName": "[リミテッドスタイル vol.5] リンのぬいぐるみ/S"
+    },
+    {
+      "id": 1925,
+      "craftTargetId": 1925,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1925,
+      "fixtureName": "[リミテッドスタイル vol.5] リンのぬいぐるみ/M"
+    },
+    {
+      "id": 1926,
+      "craftTargetId": 1926,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1926,
+      "fixtureName": "[リミテッドスタイル vol.5] リンのぬいぐるみ/L"
     },
     {
       "id": -900002,
@@ -27729,6 +27913,51 @@
       "assetbundleName": "mdl_bir2111_fixture_arch1"
     },
     {
+      "id": 1522,
+      "mysekaiFixtureType": "system",
+      "name": "バースデーケーキ '26（雫）",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_bir2108_fixture_cake1"
+    },
+    {
+      "id": 1523,
+      "mysekaiFixtureType": "normal",
+      "name": "バースデーバルーン '26（雫）",
+      "mysekaiFixtureMainGenreId": 3,
+      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_bir2108_fixture_balloon1"
+    },
+    {
+      "id": 1524,
+      "mysekaiFixtureType": "normal",
+      "name": "バースデーブーケ '26（雫）",
+      "mysekaiFixtureMainGenreId": 3,
+      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_bir2108_fixture_flower1"
+    },
+    {
+      "id": 1525,
+      "mysekaiFixtureType": "normal",
+      "name": "バースデーネームブロック '26（雫）",
+      "mysekaiFixtureMainGenreId": 32,
+      "mysekaiFixtureSubGenreId": 38,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_bir2108_fixture_nameobject1"
+    },
+    {
+      "id": 1526,
+      "mysekaiFixtureType": "normal",
+      "name": "バースデーアーチ '26（雫）",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_bir2108_fixture_arch1"
+    },
+    {
       "id": 1632,
       "mysekaiFixtureType": "normal",
       "name": "甘味処",
@@ -29941,6 +30170,168 @@
       "mysekaiFixtureSubGenreId": 10,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_pas126_fixture_doll6large"
+    },
+    {
+      "id": 1909,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 一歌のぬいぐるみ/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas101_fixture_doll6small"
+    },
+    {
+      "id": 1910,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 一歌のぬいぐるみ/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas101_fixture_doll6medium"
+    },
+    {
+      "id": 1911,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 一歌のぬいぐるみ/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas101_fixture_doll6large"
+    },
+    {
+      "id": 1912,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 遥のぬいぐるみ/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas106_fixture_doll6small"
+    },
+    {
+      "id": 1913,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 遥のぬいぐるみ/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas106_fixture_doll6medium"
+    },
+    {
+      "id": 1914,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 遥のぬいぐるみ/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas106_fixture_doll6large"
+    },
+    {
+      "id": 1915,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] こはねのぬいぐるみ/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas109_fixture_doll6small"
+    },
+    {
+      "id": 1916,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] こはねのぬいぐるみ/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas109_fixture_doll6medium"
+    },
+    {
+      "id": 1917,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] こはねのぬいぐるみ/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas109_fixture_doll6large"
+    },
+    {
+      "id": 1918,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 寧々のぬいぐるみ/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas115_fixture_doll6small"
+    },
+    {
+      "id": 1919,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 寧々のぬいぐるみ/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas115_fixture_doll6medium"
+    },
+    {
+      "id": 1920,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 寧々のぬいぐるみ/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas115_fixture_doll6large"
+    },
+    {
+      "id": 1921,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 絵名のぬいぐるみ/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas119_fixture_doll6small"
+    },
+    {
+      "id": 1922,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 絵名のぬいぐるみ/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas119_fixture_doll6medium"
+    },
+    {
+      "id": 1923,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] 絵名のぬいぐるみ/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas119_fixture_doll6large"
+    },
+    {
+      "id": 1924,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] リンのぬいぐるみ/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas122_fixture_doll6small"
+    },
+    {
+      "id": 1925,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] リンのぬいぐるみ/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas122_fixture_doll6medium"
+    },
+    {
+      "id": 1926,
+      "mysekaiFixtureType": "normal",
+      "name": "[リミテッドスタイル vol.5] リンのぬいぐるみ/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_pas122_fixture_doll6large"
     },
     {
       "id": 900002,
@@ -141466,6 +141857,26 @@
           "id": 8883,
           "assetbundleName": "mysekai/talk/scenario/talk",
           "lua": "mysekai_talk_026classroom_031_002"
+        }
+      ]
+    },
+    {
+      "id": 8337,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1526
+      ],
+      "talkIds": [
+        8884
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 8884,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_birthday2026_008_004"
         }
       ]
     }
