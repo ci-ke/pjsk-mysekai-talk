@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import catalogJson from "../../public/data/catalog-cn.json";
 import { createBlueprintEntries, getEntrySummary } from "./catalog";
-import { filterBlueprintEntries } from "./filters";
+import { filterBlueprintEntries, sortBlueprintEntries } from "./filters";
+import { formatTimestamp } from "./format";
 import { parseUserJson, normalizeTalkStatuses, UserDataError } from "./userData";
 import type { Catalog, FilterState } from "../types";
 
@@ -80,9 +81,31 @@ describe("user data normalization", () => {
 
     expect(progress.sourceFileName).toBe("compact.json");
     expect(progress.ownedBlueprintIds).toEqual(new Set([10, 20]));
+    expect(progress.blueprintObtainedAt).toEqual(new Map([[10, 1], [20, 2]]));
+    expect(progress.fixtureLastObtainedAt).toEqual(new Map());
     expect(progress.talkReadById.get(200)).toBe(true);
     expect(progress.talkReadById.get(201)).toBe(true);
     expect(progress.talkDataAvailable).toBe(true);
+  });
+
+  it("parses blueprint and fixture acquisition timestamps", () => {
+    const progress = parseUserJson({
+      updatedResources: {
+        userMysekaiBlueprints: [
+          { mysekaiBlueprintId: 10, obtainedAt: 1000 },
+          { mysekaiBlueprintId: 20, obtainedAt: 2000 },
+          { mysekaiBlueprintId: 30 },
+        ],
+        userMysekaiFixtures: [
+          { mysekaiFixtureId: 100, lastObtainedAt: 1500, quantity: 1 },
+        ],
+      },
+    });
+
+    expect(progress.blueprintObtainedAt.get(10)).toBe(1000);
+    expect(progress.blueprintObtainedAt.get(20)).toBe(2000);
+    expect(progress.blueprintObtainedAt.has(30)).toBe(false);
+    expect(progress.fixtureLastObtainedAt.get(100)).toBe(1500);
   });
 
   it("parses object talk records and nested read histories", () => {
@@ -107,6 +130,19 @@ describe("user data normalization", () => {
     expect(normalizeTalkStatuses({ "12": true, "13": false })).toEqual(
       new Map([[12, true], [13, false]])
     );
+  });
+});
+
+describe("time formatting", () => {
+  it("uses local time and appends the local UTC offset", () => {
+    const timestamp = Date.UTC(2026, 0, 1, 0, 0);
+    const text = formatTimestamp(timestamp);
+    expect(text).toMatch(/202[56]\/\d{2}\/\d{2} \d{2}:\d{2}（UTC[+-]\d+(:\d{2})?）$/);
+    // 本地时间与 UTC 的差值应和括号内偏移一致
+    const offset = -new Date(timestamp).getTimezoneOffset();
+    const sign = offset >= 0 ? "+" : "-";
+    const hours = Math.floor(Math.abs(offset) / 60);
+    expect(text).toContain(`UTC${sign}${hours}`);
   });
 });
 
@@ -256,6 +292,59 @@ describe("catalog and filters", () => {
       readGroups: 1,
       unknownGroups: 0,
     });
+  });
+
+  it("uses blueprint acquisition time and falls back to fixture time for virtual entries", () => {
+    const fixture = minimalCatalog.fixtures[0];
+    const timeCatalog: Catalog = {
+      ...minimalCatalog,
+      blueprints: [
+        { ...minimalCatalog.blueprints[0], id: 10, fixtureId: 100 },
+        { ...minimalCatalog.blueprints[0], id: -900002, fixtureId: 100, isVirtual: true, fixtureName: "大门" },
+      ],
+      fixtures: [fixture],
+      talkGroups: [],
+    };
+    const progress = parseUserJson({
+      updatedResources: {
+        userMysekaiBlueprints: [{ mysekaiBlueprintId: 10, obtainedAt: 3000 }],
+        userMysekaiFixtures: [{ mysekaiFixtureId: 100, lastObtainedAt: 5000 }],
+      },
+    });
+    const entries = createBlueprintEntries(timeCatalog, progress);
+    // 蓝图持有：优先蓝图获取时间
+    expect(entries[0]).toMatchObject({ obtainedAt: 3000, obtainedAtSource: "blueprint" });
+    // 无需蓝图：回退到家具获取时间
+    expect(entries[1]).toMatchObject({ obtainedAt: 5000, obtainedAtSource: "fixture" });
+  });
+
+  it("sorts by acquisition time with missing times always last", () => {
+    const fixture = minimalCatalog.fixtures[0];
+    const timeCatalog: Catalog = {
+      ...minimalCatalog,
+      blueprints: [10, 20, 30, 40].map((id) => ({
+        ...minimalCatalog.blueprints[0],
+        id,
+        fixtureId: id,
+      })),
+      fixtures: [10, 20, 30, 40].map((id) => ({ ...fixture, id })),
+      talkGroups: [],
+    };
+    const progress = parseUserJson({
+      updatedResources: {
+        userMysekaiBlueprints: [
+          { mysekaiBlueprintId: 10, obtainedAt: 1000 },
+          { mysekaiBlueprintId: 20, obtainedAt: 3000 },
+          { mysekaiBlueprintId: 30, obtainedAt: 2000 },
+        ],
+      },
+    });
+    const entries = createBlueprintEntries(timeCatalog, progress);
+    const ids = (direction: "asc" | "desc") =>
+      sortBlueprintEntries(entries, "obtained", direction).map((entry) => entry.blueprint.id);
+
+    expect(ids("desc")).toEqual([20, 30, 10, 40]);
+    expect(ids("asc")).toEqual([10, 30, 20, 40]);
   });
 
   it("contains the generated simplified-Chinese catalog", () => {

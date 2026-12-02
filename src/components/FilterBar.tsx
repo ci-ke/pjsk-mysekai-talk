@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { getGenreUsage } from "../domain/catalog";
-import type { Catalog, FilterState, Lang, OwnershipFilter, TalkFilter } from "../types";
+import type { Catalog, FilterState, Lang, OwnershipFilter, SortBy, SortDirection, TalkFilter } from "../types";
 
 const LANG_LABELS: Record<Lang, string> = {
   cn: "简体中文",
@@ -19,9 +19,9 @@ interface FilterBarProps {
   onReset: () => void;
   blueprintDataAvailable: boolean;
   talkDataAvailable: boolean;
-  sortBy: "id" | "name" | "progress";
-  sortDirection: "asc" | "desc";
-  onSortChange: (sortBy: "id" | "name" | "progress", direction: "asc" | "desc") => void;
+  sortBy: SortBy;
+  sortDirection: SortDirection;
+  onSortChange: (sortBy: SortBy, direction: SortDirection) => void;
   lang: Lang;
   onLangChange: (lang: Lang) => void;
 }
@@ -250,18 +250,20 @@ export default function FilterBar({
             value={`${sortBy}:${sortDirection}`}
             onChange={(event) => {
               const [nextSortBy, nextDirection] = event.target.value.split(":") as [
-                "id" | "name" | "progress",
-                "asc" | "desc"
+                SortBy,
+                SortDirection
               ];
               onSortChange(nextSortBy, nextDirection);
             }}
           >
-            <option value="id:asc">蓝图 ID 升序</option>
-            <option value="id:desc">蓝图 ID 降序</option>
+            <option value="id:asc">家具 ID 升序</option>
+            <option value="id:desc">家具 ID 降序</option>
             <option value="name:asc">名称升序</option>
             <option value="name:desc">名称降序</option>
             <option value="progress:desc">对话进度优先</option>
             <option value="progress:asc">未读优先</option>
+            <option value="obtained:desc" disabled={!blueprintDataAvailable}>获取时间：最新在前</option>
+            <option value="obtained:asc" disabled={!blueprintDataAvailable}>获取时间：最早在前</option>
           </select>
         </label>
       </div>

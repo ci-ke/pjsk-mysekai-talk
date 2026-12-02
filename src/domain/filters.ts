@@ -1,4 +1,4 @@
-import type { BlueprintEntry, FilterState, EnrichedTalkGroup } from "../types";
+import type { BlueprintEntry, FilterState, EnrichedTalkGroup, SortBy, SortDirection } from "../types";
 
 function groupMatchesTalkFilter(group: EnrichedTalkGroup, filter: FilterState["talk"]) {
   if (filter === "all" || filter === "hasTalks" || group.readState === "unknown") return true;
@@ -77,8 +77,8 @@ export function filterBlueprintEntries(
 
 export function sortBlueprintEntries(
   entries: BlueprintEntry[],
-  sortBy: "id" | "name" | "progress" = "id",
-  direction: "asc" | "desc" = "asc"
+  sortBy: SortBy = "id",
+  direction: SortDirection = "asc"
 ) {
   const directionValue = direction === "asc" ? 1 : -1;
   return [...entries].sort((a, b) => {
@@ -93,6 +93,12 @@ export function sortBlueprintEntries(
       const aRead = a.talkGroups.filter((group) => group.readState === "read").length;
       const bRead = b.talkGroups.filter((group) => group.readState === "read").length;
       result = aRead - bRead;
+    } else if (sortBy === "obtained") {
+      // 无获取时间的条目（未持有/未导入）始终排在后面，不随升降序翻转
+      if (a.obtainedAt === undefined && b.obtainedAt === undefined) return 0;
+      if (a.obtainedAt === undefined) return 1;
+      if (b.obtainedAt === undefined) return -1;
+      result = a.obtainedAt - b.obtainedAt;
     } else {
       result = a.blueprint.craftTargetId - b.blueprint.craftTargetId;
     }

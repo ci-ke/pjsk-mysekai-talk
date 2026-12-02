@@ -11,7 +11,7 @@ import { parseUserJson, parseUserJsonText, UserDataError } from "./domain/userDa
 import type { HarukiSource } from "./domain/haruki";
 import { loadMysekaiProgress, loadSuiteProgress, saveMysekaiData, saveSuiteData, clearMysekaiData, clearSuiteData, saveLang, loadLang, loadCheckedOff, saveCheckedOff, clearCheckedOff, saveFilters, loadFilters } from "./domain/cache";
 import { formatPercent } from "./domain/format";
-import type { Catalog, FilterState, Lang, UserProgress } from "./types";
+import type { Catalog, FilterState, Lang, SortBy, SortDirection, UserProgress } from "./types";
 
 const PAGE_SIZE = 36;
 const LANG_LABELS: Record<Lang, string> = {
@@ -34,6 +34,8 @@ const initialFilters: FilterState = {
 function emptyProgress(): UserProgress {
   return {
     ownedBlueprintIds: new Set(),
+    blueprintObtainedAt: new Map(),
+    fixtureLastObtainedAt: new Map(),
     talkReadById: new Map(),
     blueprintDataAvailable: false,
     talkDataAvailable: false,
@@ -54,8 +56,8 @@ export default function App() {
   const [checkedOffIds, setCheckedOffIds] = useState<Set<number>>(initCheckedOffIds);
   const [uploadError, setUploadError] = useState("");
   const [filters, setFilters] = useState<FilterState>(() => loadFilters() ?? initialFilters);
-  const [sortBy, setSortBy] = useState<"id" | "name" | "progress">("id");
-  const [sortDirection, setSortDirection] = useState<"asc" | "desc">("asc");
+  const [sortBy, setSortBy] = useState<SortBy>("id");
+  const [sortDirection, setSortDirection] = useState<SortDirection>("asc");
   const [page, setPage] = useState(1);
   const [jumpInput, setJumpInput] = useState("");
   const [expandedIds, setExpandedIds] = useState<Set<number>>(new Set());
@@ -89,6 +91,8 @@ export default function App() {
     const hasDualFormat = !!(blueprint.sourceFileName && suite.sourceFileName);
     return {
       ownedBlueprintIds: blueprint.ownedBlueprintIds,
+      blueprintObtainedAt: blueprint.blueprintObtainedAt,
+      fixtureLastObtainedAt: blueprint.fixtureLastObtainedAt,
       talkReadById: suite.talkDataAvailable ? suite.talkReadById : blueprint.talkReadById,
       blueprintDataAvailable: blueprint.blueprintDataAvailable,
       talkDataAvailable: suite.talkDataAvailable || blueprint.talkDataAvailable,
@@ -256,12 +260,11 @@ export default function App() {
           <div className="hero-kicker"><span className="hero-mark">MS</span> My SEKAI · 浏览器工具</div>
           <h1>蓝图与家具对话收集情况</h1>
           <p className="hero-lead">
-            把 `/msb` 带到浏览器：导入自己的抓包 JSON，快速找出还没拿到的蓝图和角色家具对话。
+            导入自己的抓包 JSON，快速找出还没拿到的蓝图和角色家具对话。
           </p>
           <div className="hero-meta">
-            <span>{LANG_LABELS[catalog.lang]}</span>
             <span>纯本地计算</span>
-            <span>无需账号</span>
+            <span>无需登录</span>
           </div>
         </div>
         <div className="hero-orbit hero-orbit-one" />

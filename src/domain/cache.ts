@@ -11,6 +11,9 @@ const SUITE_STORAGE_KEY = "mysekai-suite-data";
 interface CachedProgress {
   v: 1;
   ownedBlueprintIds: number[];
+  /** 旧缓存没有以下两个字段，读取时按空 Map 处理 */
+  blueprintObtainedAt?: [number, number][];
+  fixtureLastObtainedAt?: [number, number][];
   talkReadById: [number, boolean][];
   blueprintDataAvailable: boolean;
   talkDataAvailable: boolean;
@@ -23,6 +26,8 @@ function progressToCache(progress: UserProgress): CachedProgress {
   return {
     v: 1,
     ownedBlueprintIds: [...progress.ownedBlueprintIds],
+    blueprintObtainedAt: [...progress.blueprintObtainedAt],
+    fixtureLastObtainedAt: [...progress.fixtureLastObtainedAt],
     talkReadById: [...progress.talkReadById],
     blueprintDataAvailable: progress.blueprintDataAvailable,
     talkDataAvailable: progress.talkDataAvailable,
@@ -35,6 +40,8 @@ function progressToCache(progress: UserProgress): CachedProgress {
 function cacheToProgress(cached: CachedProgress): UserProgress {
   return {
     ownedBlueprintIds: new Set(cached.ownedBlueprintIds),
+    blueprintObtainedAt: new Map(cached.blueprintObtainedAt ?? []),
+    fixtureLastObtainedAt: new Map(cached.fixtureLastObtainedAt ?? []),
     talkReadById: new Map(cached.talkReadById),
     blueprintDataAvailable: cached.blueprintDataAvailable,
     talkDataAvailable: cached.talkDataAvailable,

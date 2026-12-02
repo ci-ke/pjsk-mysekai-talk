@@ -73,16 +73,43 @@ export function extractUpdatedResources(input: unknown): Record<string, unknown>
   throw new UserDataError("JSON 顶层不是对象，无法读取 My SEKAI 数据。");
 }
 
-function normalizeBlueprintIds(value: unknown): Set<number> {
+interface NormalizedBlueprints {
+  ids: Set<number>;
+  /** 蓝图 ID → 蓝图获取时间（毫秒时间戳） */
+  obtainedAt: Map<number, number>;
+}
+
+function normalizeBlueprints(value: unknown): NormalizedBlueprints {
   const ids = new Set<number>();
-  if (!Array.isArray(value)) return ids;
+  const obtainedAt = new Map<number, number>();
+  if (!Array.isArray(value)) return { ids, obtainedAt };
 
   for (const item of value) {
     const rawId = isRecord(item) ? item.mysekaiBlueprintId ?? item.id : item;
     const id = asFiniteNumber(rawId);
-    if (id !== null) ids.add(id);
+    if (id === null) continue;
+    ids.add(id);
+
+    if (isRecord(item)) {
+      const time = asFiniteNumber(item.obtainedAt ?? item.lastObtainedAt ?? item.createdAt);
+      if (time !== null && time > 0) obtainedAt.set(id, time);
+    }
   }
-  return ids;
+  return { ids, obtainedAt };
+}
+
+/** 家具记录里的最后获取时间；同一家具重复获得会刷新该时间。 */
+function normalizeFixtureLastObtainedAt(value: unknown): Map<number, number> {
+  const result = new Map<number, number>();
+  if (!Array.isArray(value)) return result;
+
+  for (const item of value) {
+    if (!isRecord(item)) continue;
+    const id = asFiniteNumber(item.mysekaiFixtureId ?? item.fixtureId ?? item.id);
+    const time = asFiniteNumber(item.lastObtainedAt ?? item.obtainedAt);
+    if (id !== null && time !== null && time > 0) result.set(id, time);
+  }
+  return result;
 }
 
 function addTalkStatus(map: Map<number, boolean>, id: number, status: boolean) {
@@ -154,6 +181,7 @@ export function parseUserJson(
 function parseMysekaiFormat(input: Record<string, unknown>, sourceFileName?: string): UserProgress {
   const resources = extractUpdatedResources(input);
   const blueprintSource = findFirstProperty(resources, ["userMysekaiBlueprints"], 2);
+  const fixtureSource = findFirstProperty(resources, ["userMysekaiFixtures"], 2);
   const talkSource = findFirstProperty(resources, ["userMysekaiCharacterTalks"], 2);
   const historySource = findFirstProperty(
     resources,
@@ -171,9 +199,12 @@ function parseMysekaiFormat(input: Record<string, unknown>, sourceFileName?: str
   const talkDataAvailable = talkSource.found || historySource.found;
   // Haruki 公开接口在响应顶层额外带 upload_time，作为 updatedResources.now 的兜底。
   const updatedAt = asFiniteNumber(resources.now ?? resources.updatedAt ?? input.upload_time);
+  const blueprints = normalizeBlueprints(blueprintSource.value);
 
   return {
-    ownedBlueprintIds: normalizeBlueprintIds(blueprintSource.value),
+    ownedBlueprintIds: blueprints.ids,
+    blueprintObtainedAt: blueprints.obtainedAt,
+    fixtureLastObtainedAt: normalizeFixtureLastObtainedAt(fixtureSource.value),
     talkReadById: normalizeTalkStatuses(talkValue),
     blueprintDataAvailable: true,
     talkDataAvailable,
@@ -191,6 +222,8 @@ function parseSuiteFormat(input: Record<string, unknown>, sourceFileName?: strin
 
   return {
     ownedBlueprintIds: new Set(),
+    blueprintObtainedAt: new Map(),
+    fixtureLastObtainedAt: new Map(),
     talkReadById: normalizeTalkStatuses(talkValue),
     blueprintDataAvailable: false,
     talkDataAvailable,

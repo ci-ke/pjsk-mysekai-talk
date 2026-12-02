@@ -97,10 +97,18 @@ export interface BlueprintEntry {
   allTalkGroups: EnrichedTalkGroup[];
   mainGenreName: string;
   subGenreName: string;
+  /** 获取时间（毫秒时间戳）。蓝图持有者取蓝图获取时间，无需蓝图/缺少蓝图时间时回退到家具获取时间 */
+  obtainedAt?: number;
+  /** 获取时间来源 */
+  obtainedAtSource?: "blueprint" | "fixture";
 }
 
 export interface UserProgress {
   ownedBlueprintIds: Set<number>;
+  /** 蓝图 ID → 蓝图获取时间（毫秒时间戳） */
+  blueprintObtainedAt: Map<number, number>;
+  /** 家具 ID → 家具最后获取时间（毫秒时间戳） */
+  fixtureLastObtainedAt: Map<number, number>;
   talkReadById: Map<number, boolean>;
   blueprintDataAvailable: boolean;
   talkDataAvailable: boolean;
@@ -112,6 +120,8 @@ export interface UserProgress {
 export type OwnershipFilter = "all" | "owned" | "unowned" | "realOnly" | "noBlueprint";
 export type TalkFilter = "all" | "hasTalks" | "read" | "unread" | "allRead";
 export type DataSourceFormat = "mysekai" | "suite" | "dual";
+export type SortBy = "id" | "name" | "progress" | "obtained";
+export type SortDirection = "asc" | "desc";
 
 export interface FilterState {
   ownership: OwnershipFilter;

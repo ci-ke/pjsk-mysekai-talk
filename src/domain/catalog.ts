@@ -67,11 +67,18 @@ export function createBlueprintEntries(
     const allTalkGroups = fixture
       ? (groupsByFixture.get(fixture.id) || []).map((group) => enrichTalkGroup(group, progress))
       : [];
+    const owned = blueprint.isVirtual ? true : progress.ownedBlueprintIds.has(blueprint.id);
+    const fixtureTime = owned && fixture ? progress.fixtureLastObtainedAt.get(fixture.id) : undefined;
+    const blueprintTime =
+      blueprint.isVirtual || !owned ? undefined : progress.blueprintObtainedAt.get(blueprint.id);
+    const obtainedAt = blueprintTime ?? fixtureTime;
+    const obtainedAtSource =
+      obtainedAt === undefined ? undefined : blueprintTime !== undefined ? "blueprint" : "fixture";
 
     return {
       blueprint,
       fixture,
-      owned: blueprint.isVirtual ? true : progress.ownedBlueprintIds.has(blueprint.id),
+      owned,
       ownershipKnown: blueprint.isVirtual ? true : progress.blueprintDataAvailable,
       isVirtual: Boolean(blueprint.isVirtual),
       talkGroups: allTalkGroups,
@@ -82,6 +89,8 @@ export function createBlueprintEntries(
       subGenreName: fixture?.mysekaiFixtureSubGenreId
         ? subGenres.get(fixture.mysekaiFixtureSubGenreId) || ""
         : "",
+      obtainedAt,
+      obtainedAtSource,
     };
   });
 }

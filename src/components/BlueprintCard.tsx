@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { BlueprintEntry, Catalog, EnrichedTalkGroup, Lang } from "../types";
 import { getCharacterColor, getFixtureThumbnailUrls, getInitials } from "../domain/assets";
 import { getGroupCharacterNames, getUnitName } from "../domain/catalog";
+import { formatTimestamp } from "../domain/format";
 import TalkViewer from "./TalkViewer";
 
 interface BlueprintCardProps {
@@ -55,7 +56,7 @@ export default function BlueprintCard({ entry, catalog, expanded, onToggle, lang
             loading="lazy"
             onError={() => setThumbnailIndex((index) => (index < thumbnailUrls.length ? index + 1 : index))}
           />
-          <span className="fixture-id">#{entry.blueprint.id}</span>
+          <span className="fixture-id">#{fixture?.id ?? entry.blueprint.fixtureId ?? entry.blueprint.id}</span>
         </div>
         <div className="blueprint-card-copy">
           <div className="card-title-row">
@@ -65,7 +66,12 @@ export default function BlueprintCard({ entry, catalog, expanded, onToggle, lang
             </span>
           </div>
           <p className="card-subtitle">
-            蓝图 ID {entry.blueprint.id} · 家具 ID {entry.blueprint.fixtureId ?? "—"}
+            {entry.isVirtual
+              ? <>家具 ID {entry.blueprint.fixtureId ?? "—"}</>
+              : <>蓝图 ID {entry.blueprint.id}</>}
+            {entry.obtainedAt !== undefined && (
+              <> · {entry.obtainedAtSource === "fixture" ? "家具获取" : "蓝图获取"} {formatTimestamp(entry.obtainedAt)}</>
+            )}
           </p>
           <div className="tag-row">
             <span className="tag tag-category">{entry.mainGenreName}</span>
