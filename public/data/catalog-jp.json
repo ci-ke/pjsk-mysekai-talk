@@ -27961,8 +27961,8 @@
       "id": 1632,
       "mysekaiFixtureType": "normal",
       "name": "甘味処",
-      "mysekaiFixtureMainGenreId": 33,
-      "mysekaiFixtureSubGenreId": null,
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_ext0029_fixture_cafe1"
     },
@@ -27970,8 +27970,8 @@
       "id": 1633,
       "mysekaiFixtureType": "normal",
       "name": "お土産処",
-      "mysekaiFixtureMainGenreId": 33,
-      "mysekaiFixtureSubGenreId": null,
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_ext0029_fixture_shop1"
     },
