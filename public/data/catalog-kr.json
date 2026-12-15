@@ -7835,6 +7835,46 @@
       "fixtureName": "따끈따끈 온천의 과일 맛 우유"
     },
     {
+      "id": 1099,
+      "craftTargetId": 1099,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1099,
+      "fixtureName": "크리스마스트리"
+    },
+    {
+      "id": 1100,
+      "craftTargetId": 1100,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1100,
+      "fixtureName": "크리스마스 썰매"
+    },
+    {
+      "id": 1101,
+      "craftTargetId": 1101,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1101,
+      "fixtureName": "크리스마스 선물"
+    },
+    {
+      "id": 1102,
+      "craftTargetId": 1102,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1102,
+      "fixtureName": "크리스마스 화환"
+    },
+    {
+      "id": 1103,
+      "craftTargetId": 1103,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1103,
+      "fixtureName": "크리스마스 조명"
+    },
+    {
       "id": 1106,
       "craftTargetId": 1106,
       "isEnableSketch": false,
@@ -8651,6 +8691,62 @@
       "fixtureName": "버스 정류장 쓰레기통"
     },
     {
+      "id": 10000007,
+      "craftTargetId": 90017,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90017,
+      "fixtureName": "크리스마스 선물 인형"
+    },
+    {
+      "id": 10000008,
+      "craftTargetId": 90018,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90018,
+      "fixtureName": "비밀의 난로"
+    },
+    {
+      "id": 10000009,
+      "craftTargetId": 90019,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90019,
+      "fixtureName": "비밀 소원"
+    },
+    {
+      "id": 10000010,
+      "craftTargetId": 90020,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90020,
+      "fixtureName": "크리스마스 열차"
+    },
+    {
+      "id": 10000011,
+      "craftTargetId": 90021,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90021,
+      "fixtureName": "세카이의 눈사람"
+    },
+    {
+      "id": 10000012,
+      "craftTargetId": 90022,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90022,
+      "fixtureName": "산타의 우체통"
+    },
+    {
+      "id": 10000013,
+      "craftTargetId": 90023,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 90023,
+      "fixtureName": "선물을 위한 방향표"
+    },
+    {
       "id": -900002,
       "craftTargetId": 900002,
       "isVirtual": true,
@@ -8757,6 +8853,708 @@
       "isObtainedByConvert": false,
       "fixtureId": 1469,
       "fixtureName": "Mirai 조각상"
+    },
+    {
+      "id": -1303,
+      "craftTargetId": 1303,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1303,
+      "fixtureName": "KAITO의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1302,
+      "craftTargetId": 1302,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1302,
+      "fixtureName": "KAITO의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1301,
+      "craftTargetId": 1301,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1301,
+      "fixtureName": "KAITO의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1300,
+      "craftTargetId": 1300,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1300,
+      "fixtureName": "MEIKO의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1299,
+      "craftTargetId": 1299,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1299,
+      "fixtureName": "MEIKO의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1298,
+      "craftTargetId": 1298,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1298,
+      "fixtureName": "MEIKO의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1297,
+      "craftTargetId": 1297,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1297,
+      "fixtureName": "루카의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1296,
+      "craftTargetId": 1296,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1296,
+      "fixtureName": "루카의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1295,
+      "craftTargetId": 1295,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1295,
+      "fixtureName": "루카의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1294,
+      "craftTargetId": 1294,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1294,
+      "fixtureName": "렌의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1293,
+      "craftTargetId": 1293,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1293,
+      "fixtureName": "렌의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1292,
+      "craftTargetId": 1292,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1292,
+      "fixtureName": "렌의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1291,
+      "craftTargetId": 1291,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1291,
+      "fixtureName": "린의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1290,
+      "craftTargetId": 1290,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1290,
+      "fixtureName": "린의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1289,
+      "craftTargetId": 1289,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1289,
+      "fixtureName": "린의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1288,
+      "craftTargetId": 1288,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1288,
+      "fixtureName": "미쿠의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1287,
+      "craftTargetId": 1287,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1287,
+      "fixtureName": "미쿠의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1286,
+      "craftTargetId": 1286,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1286,
+      "fixtureName": "미쿠의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1285,
+      "craftTargetId": 1285,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1285,
+      "fixtureName": "미즈키의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1284,
+      "craftTargetId": 1284,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1284,
+      "fixtureName": "미즈키의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1283,
+      "craftTargetId": 1283,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1283,
+      "fixtureName": "미즈키의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1282,
+      "craftTargetId": 1282,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1282,
+      "fixtureName": "에나의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1281,
+      "craftTargetId": 1281,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1281,
+      "fixtureName": "에나의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1280,
+      "craftTargetId": 1280,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1280,
+      "fixtureName": "에나의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1279,
+      "craftTargetId": 1279,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1279,
+      "fixtureName": "마후유의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1278,
+      "craftTargetId": 1278,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1278,
+      "fixtureName": "마후유의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1277,
+      "craftTargetId": 1277,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1277,
+      "fixtureName": "마후유의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1276,
+      "craftTargetId": 1276,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1276,
+      "fixtureName": "카나데의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1275,
+      "craftTargetId": 1275,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1275,
+      "fixtureName": "카나데의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1274,
+      "craftTargetId": 1274,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1274,
+      "fixtureName": "카나데의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1273,
+      "craftTargetId": 1273,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1273,
+      "fixtureName": "루이의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1272,
+      "craftTargetId": 1272,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1272,
+      "fixtureName": "루이의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1271,
+      "craftTargetId": 1271,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1271,
+      "fixtureName": "루이의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1270,
+      "craftTargetId": 1270,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1270,
+      "fixtureName": "네네의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1269,
+      "craftTargetId": 1269,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1269,
+      "fixtureName": "네네의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1268,
+      "craftTargetId": 1268,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1268,
+      "fixtureName": "네네의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1267,
+      "craftTargetId": 1267,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1267,
+      "fixtureName": "에무의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1266,
+      "craftTargetId": 1266,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1266,
+      "fixtureName": "에무의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1265,
+      "craftTargetId": 1265,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1265,
+      "fixtureName": "에무의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1264,
+      "craftTargetId": 1264,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1264,
+      "fixtureName": "츠카사의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1263,
+      "craftTargetId": 1263,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1263,
+      "fixtureName": "츠카사의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1262,
+      "craftTargetId": 1262,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1262,
+      "fixtureName": "츠카사의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1261,
+      "craftTargetId": 1261,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1261,
+      "fixtureName": "토우야의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1260,
+      "craftTargetId": 1260,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1260,
+      "fixtureName": "토우야의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1259,
+      "craftTargetId": 1259,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1259,
+      "fixtureName": "토우야의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1258,
+      "craftTargetId": 1258,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1258,
+      "fixtureName": "아키토의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1257,
+      "craftTargetId": 1257,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1257,
+      "fixtureName": "아키토의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1256,
+      "craftTargetId": 1256,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1256,
+      "fixtureName": "아키토의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1255,
+      "craftTargetId": 1255,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1255,
+      "fixtureName": "안의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1254,
+      "craftTargetId": 1254,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1254,
+      "fixtureName": "안의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1253,
+      "craftTargetId": 1253,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1253,
+      "fixtureName": "안의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1252,
+      "craftTargetId": 1252,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1252,
+      "fixtureName": "코하네의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1251,
+      "craftTargetId": 1251,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1251,
+      "fixtureName": "코하네의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1250,
+      "craftTargetId": 1250,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1250,
+      "fixtureName": "코하네의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1249,
+      "craftTargetId": 1249,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1249,
+      "fixtureName": "시즈쿠의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1248,
+      "craftTargetId": 1248,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1248,
+      "fixtureName": "시즈쿠의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1247,
+      "craftTargetId": 1247,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1247,
+      "fixtureName": "시즈쿠의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1246,
+      "craftTargetId": 1246,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1246,
+      "fixtureName": "아이리의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1245,
+      "craftTargetId": 1245,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1245,
+      "fixtureName": "아이리의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1244,
+      "craftTargetId": 1244,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1244,
+      "fixtureName": "아이리의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1243,
+      "craftTargetId": 1243,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1243,
+      "fixtureName": "하루카의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1242,
+      "craftTargetId": 1242,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1242,
+      "fixtureName": "하루카의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1241,
+      "craftTargetId": 1241,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1241,
+      "fixtureName": "하루카의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1240,
+      "craftTargetId": 1240,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1240,
+      "fixtureName": "미노리의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1239,
+      "craftTargetId": 1239,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1239,
+      "fixtureName": "미노리의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1238,
+      "craftTargetId": 1238,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1238,
+      "fixtureName": "미노리의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1237,
+      "craftTargetId": 1237,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1237,
+      "fixtureName": "시호의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1236,
+      "craftTargetId": 1236,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1236,
+      "fixtureName": "시호의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1235,
+      "craftTargetId": 1235,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1235,
+      "fixtureName": "시호의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1234,
+      "craftTargetId": 1234,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1234,
+      "fixtureName": "호나미의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1233,
+      "craftTargetId": 1233,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1233,
+      "fixtureName": "호나미의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1232,
+      "craftTargetId": 1232,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1232,
+      "fixtureName": "호나미의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1231,
+      "craftTargetId": 1231,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1231,
+      "fixtureName": "사키의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1230,
+      "craftTargetId": 1230,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1230,
+      "fixtureName": "사키의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1229,
+      "craftTargetId": 1229,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1229,
+      "fixtureName": "사키의 다이아몬드 오브제/S"
+    },
+    {
+      "id": -1228,
+      "craftTargetId": 1228,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1228,
+      "fixtureName": "이치카의 다이아몬드 오브제/L"
+    },
+    {
+      "id": -1227,
+      "craftTargetId": 1227,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1227,
+      "fixtureName": "이치카의 다이아몬드 오브제/M"
+    },
+    {
+      "id": -1226,
+      "craftTargetId": 1226,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1226,
+      "fixtureName": "이치카의 다이아몬드 오브제/S"
     },
     {
       "id": -1225,
@@ -18706,6 +19504,51 @@
       "assetbundleName": "mdl_ext0022_fixture_fruitmilk1"
     },
     {
+      "id": 1099,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스트리",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 7,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0023_fixture_tree1"
+    },
+    {
+      "id": 1100,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스 썰매",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0023_fixture_sled1"
+    },
+    {
+      "id": 1101,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스 선물",
+      "mysekaiFixtureMainGenreId": 3,
+      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0023_fixture_box1"
+    },
+    {
+      "id": 1102,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스 화환",
+      "mysekaiFixtureMainGenreId": 4,
+      "mysekaiFixtureSubGenreId": 14,
+      "mysekaiSettableLayoutType": "wall",
+      "assetbundleName": "mdl_ext0023_fixture_lease1"
+    },
+    {
+      "id": 1103,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스 조명",
+      "mysekaiFixtureMainGenreId": 4,
+      "mysekaiFixtureSubGenreId": 14,
+      "mysekaiSettableLayoutType": "wall",
+      "assetbundleName": "mdl_ext0023_fixture_garland1"
+    },
+    {
       "id": 1106,
       "mysekaiFixtureType": "normal",
       "name": "[리미티드 스타일 vol.2] 호나미 인형/S",
@@ -19732,6 +20575,708 @@
       "assetbundleName": "mdl_pas126_fixture_doll4large"
     },
     {
+      "id": 1226,
+      "mysekaiFixtureType": "normal",
+      "name": "이치카의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs101_fixture_crystal1small"
+    },
+    {
+      "id": 1227,
+      "mysekaiFixtureType": "normal",
+      "name": "이치카의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs101_fixture_crystal1medium"
+    },
+    {
+      "id": 1228,
+      "mysekaiFixtureType": "normal",
+      "name": "이치카의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs101_fixture_crystal1large"
+    },
+    {
+      "id": 1229,
+      "mysekaiFixtureType": "normal",
+      "name": "사키의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs102_fixture_crystal1small"
+    },
+    {
+      "id": 1230,
+      "mysekaiFixtureType": "normal",
+      "name": "사키의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs102_fixture_crystal1medium"
+    },
+    {
+      "id": 1231,
+      "mysekaiFixtureType": "normal",
+      "name": "사키의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs102_fixture_crystal1large"
+    },
+    {
+      "id": 1232,
+      "mysekaiFixtureType": "normal",
+      "name": "호나미의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs103_fixture_crystal1small"
+    },
+    {
+      "id": 1233,
+      "mysekaiFixtureType": "normal",
+      "name": "호나미의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs103_fixture_crystal1medium"
+    },
+    {
+      "id": 1234,
+      "mysekaiFixtureType": "normal",
+      "name": "호나미의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs103_fixture_crystal1large"
+    },
+    {
+      "id": 1235,
+      "mysekaiFixtureType": "normal",
+      "name": "시호의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs104_fixture_crystal1small"
+    },
+    {
+      "id": 1236,
+      "mysekaiFixtureType": "normal",
+      "name": "시호의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs104_fixture_crystal1medium"
+    },
+    {
+      "id": 1237,
+      "mysekaiFixtureType": "normal",
+      "name": "시호의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs104_fixture_crystal1large"
+    },
+    {
+      "id": 1238,
+      "mysekaiFixtureType": "normal",
+      "name": "미노리의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs105_fixture_crystal1small"
+    },
+    {
+      "id": 1239,
+      "mysekaiFixtureType": "normal",
+      "name": "미노리의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs105_fixture_crystal1medium"
+    },
+    {
+      "id": 1240,
+      "mysekaiFixtureType": "normal",
+      "name": "미노리의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs105_fixture_crystal1large"
+    },
+    {
+      "id": 1241,
+      "mysekaiFixtureType": "normal",
+      "name": "하루카의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs106_fixture_crystal1small"
+    },
+    {
+      "id": 1242,
+      "mysekaiFixtureType": "normal",
+      "name": "하루카의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs106_fixture_crystal1medium"
+    },
+    {
+      "id": 1243,
+      "mysekaiFixtureType": "normal",
+      "name": "하루카의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs106_fixture_crystal1large"
+    },
+    {
+      "id": 1244,
+      "mysekaiFixtureType": "normal",
+      "name": "아이리의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs107_fixture_crystal1small"
+    },
+    {
+      "id": 1245,
+      "mysekaiFixtureType": "normal",
+      "name": "아이리의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs107_fixture_crystal1medium"
+    },
+    {
+      "id": 1246,
+      "mysekaiFixtureType": "normal",
+      "name": "아이리의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs107_fixture_crystal1large"
+    },
+    {
+      "id": 1247,
+      "mysekaiFixtureType": "normal",
+      "name": "시즈쿠의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs108_fixture_crystal1small"
+    },
+    {
+      "id": 1248,
+      "mysekaiFixtureType": "normal",
+      "name": "시즈쿠의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs108_fixture_crystal1medium"
+    },
+    {
+      "id": 1249,
+      "mysekaiFixtureType": "normal",
+      "name": "시즈쿠의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs108_fixture_crystal1large"
+    },
+    {
+      "id": 1250,
+      "mysekaiFixtureType": "normal",
+      "name": "코하네의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs109_fixture_crystal1small"
+    },
+    {
+      "id": 1251,
+      "mysekaiFixtureType": "normal",
+      "name": "코하네의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs109_fixture_crystal1medium"
+    },
+    {
+      "id": 1252,
+      "mysekaiFixtureType": "normal",
+      "name": "코하네의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs109_fixture_crystal1large"
+    },
+    {
+      "id": 1253,
+      "mysekaiFixtureType": "normal",
+      "name": "안의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs110_fixture_crystal1small"
+    },
+    {
+      "id": 1254,
+      "mysekaiFixtureType": "normal",
+      "name": "안의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs110_fixture_crystal1medium"
+    },
+    {
+      "id": 1255,
+      "mysekaiFixtureType": "normal",
+      "name": "안의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs110_fixture_crystal1large"
+    },
+    {
+      "id": 1256,
+      "mysekaiFixtureType": "normal",
+      "name": "아키토의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs111_fixture_crystal1small"
+    },
+    {
+      "id": 1257,
+      "mysekaiFixtureType": "normal",
+      "name": "아키토의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs111_fixture_crystal1medium"
+    },
+    {
+      "id": 1258,
+      "mysekaiFixtureType": "normal",
+      "name": "아키토의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs111_fixture_crystal1large"
+    },
+    {
+      "id": 1259,
+      "mysekaiFixtureType": "normal",
+      "name": "토우야의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs112_fixture_crystal1small"
+    },
+    {
+      "id": 1260,
+      "mysekaiFixtureType": "normal",
+      "name": "토우야의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs112_fixture_crystal1medium"
+    },
+    {
+      "id": 1261,
+      "mysekaiFixtureType": "normal",
+      "name": "토우야의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs112_fixture_crystal1large"
+    },
+    {
+      "id": 1262,
+      "mysekaiFixtureType": "normal",
+      "name": "츠카사의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs113_fixture_crystal1small"
+    },
+    {
+      "id": 1263,
+      "mysekaiFixtureType": "normal",
+      "name": "츠카사의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs113_fixture_crystal1medium"
+    },
+    {
+      "id": 1264,
+      "mysekaiFixtureType": "normal",
+      "name": "츠카사의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs113_fixture_crystal1large"
+    },
+    {
+      "id": 1265,
+      "mysekaiFixtureType": "normal",
+      "name": "에무의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs114_fixture_crystal1small"
+    },
+    {
+      "id": 1266,
+      "mysekaiFixtureType": "normal",
+      "name": "에무의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs114_fixture_crystal1medium"
+    },
+    {
+      "id": 1267,
+      "mysekaiFixtureType": "normal",
+      "name": "에무의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs114_fixture_crystal1large"
+    },
+    {
+      "id": 1268,
+      "mysekaiFixtureType": "normal",
+      "name": "네네의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs115_fixture_crystal1small"
+    },
+    {
+      "id": 1269,
+      "mysekaiFixtureType": "normal",
+      "name": "네네의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs115_fixture_crystal1medium"
+    },
+    {
+      "id": 1270,
+      "mysekaiFixtureType": "normal",
+      "name": "네네의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs115_fixture_crystal1large"
+    },
+    {
+      "id": 1271,
+      "mysekaiFixtureType": "normal",
+      "name": "루이의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs116_fixture_crystal1small"
+    },
+    {
+      "id": 1272,
+      "mysekaiFixtureType": "normal",
+      "name": "루이의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs116_fixture_crystal1medium"
+    },
+    {
+      "id": 1273,
+      "mysekaiFixtureType": "normal",
+      "name": "루이의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs116_fixture_crystal1large"
+    },
+    {
+      "id": 1274,
+      "mysekaiFixtureType": "normal",
+      "name": "카나데의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs117_fixture_crystal1small"
+    },
+    {
+      "id": 1275,
+      "mysekaiFixtureType": "normal",
+      "name": "카나데의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs117_fixture_crystal1medium"
+    },
+    {
+      "id": 1276,
+      "mysekaiFixtureType": "normal",
+      "name": "카나데의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs117_fixture_crystal1large"
+    },
+    {
+      "id": 1277,
+      "mysekaiFixtureType": "normal",
+      "name": "마후유의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs118_fixture_crystal1small"
+    },
+    {
+      "id": 1278,
+      "mysekaiFixtureType": "normal",
+      "name": "마후유의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs118_fixture_crystal1medium"
+    },
+    {
+      "id": 1279,
+      "mysekaiFixtureType": "normal",
+      "name": "마후유의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs118_fixture_crystal1large"
+    },
+    {
+      "id": 1280,
+      "mysekaiFixtureType": "normal",
+      "name": "에나의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs119_fixture_crystal1small"
+    },
+    {
+      "id": 1281,
+      "mysekaiFixtureType": "normal",
+      "name": "에나의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs119_fixture_crystal1medium"
+    },
+    {
+      "id": 1282,
+      "mysekaiFixtureType": "normal",
+      "name": "에나의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs119_fixture_crystal1large"
+    },
+    {
+      "id": 1283,
+      "mysekaiFixtureType": "normal",
+      "name": "미즈키의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs120_fixture_crystal1small"
+    },
+    {
+      "id": 1284,
+      "mysekaiFixtureType": "normal",
+      "name": "미즈키의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs120_fixture_crystal1medium"
+    },
+    {
+      "id": 1285,
+      "mysekaiFixtureType": "normal",
+      "name": "미즈키의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs120_fixture_crystal1large"
+    },
+    {
+      "id": 1286,
+      "mysekaiFixtureType": "normal",
+      "name": "미쿠의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs121_fixture_crystal1small"
+    },
+    {
+      "id": 1287,
+      "mysekaiFixtureType": "normal",
+      "name": "미쿠의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs121_fixture_crystal1medium"
+    },
+    {
+      "id": 1288,
+      "mysekaiFixtureType": "normal",
+      "name": "미쿠의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs121_fixture_crystal1large"
+    },
+    {
+      "id": 1289,
+      "mysekaiFixtureType": "normal",
+      "name": "린의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs122_fixture_crystal1small"
+    },
+    {
+      "id": 1290,
+      "mysekaiFixtureType": "normal",
+      "name": "린의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs122_fixture_crystal1medium"
+    },
+    {
+      "id": 1291,
+      "mysekaiFixtureType": "normal",
+      "name": "린의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs122_fixture_crystal1large"
+    },
+    {
+      "id": 1292,
+      "mysekaiFixtureType": "normal",
+      "name": "렌의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs123_fixture_crystal1small"
+    },
+    {
+      "id": 1293,
+      "mysekaiFixtureType": "normal",
+      "name": "렌의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs123_fixture_crystal1medium"
+    },
+    {
+      "id": 1294,
+      "mysekaiFixtureType": "normal",
+      "name": "렌의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs123_fixture_crystal1large"
+    },
+    {
+      "id": 1295,
+      "mysekaiFixtureType": "normal",
+      "name": "루카의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs124_fixture_crystal1small"
+    },
+    {
+      "id": 1296,
+      "mysekaiFixtureType": "normal",
+      "name": "루카의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs124_fixture_crystal1medium"
+    },
+    {
+      "id": 1297,
+      "mysekaiFixtureType": "normal",
+      "name": "루카의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs124_fixture_crystal1large"
+    },
+    {
+      "id": 1298,
+      "mysekaiFixtureType": "normal",
+      "name": "MEIKO의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs125_fixture_crystal1small"
+    },
+    {
+      "id": 1299,
+      "mysekaiFixtureType": "normal",
+      "name": "MEIKO의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs125_fixture_crystal1medium"
+    },
+    {
+      "id": 1300,
+      "mysekaiFixtureType": "normal",
+      "name": "MEIKO의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs125_fixture_crystal1large"
+    },
+    {
+      "id": 1301,
+      "mysekaiFixtureType": "normal",
+      "name": "KAITO의 다이아몬드 오브제/S",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs126_fixture_crystal1small"
+    },
+    {
+      "id": 1302,
+      "mysekaiFixtureType": "normal",
+      "name": "KAITO의 다이아몬드 오브제/M",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs126_fixture_crystal1medium"
+    },
+    {
+      "id": 1303,
+      "mysekaiFixtureType": "normal",
+      "name": "KAITO의 다이아몬드 오브제/L",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_crs126_fixture_crystal1large"
+    },
+    {
       "id": 1469,
       "mysekaiFixtureType": "normal",
       "name": "Mirai 조각상",
@@ -19853,7 +21398,7 @@
       "mysekaiFixtureType": "normal",
       "name": "해변 세면대",
       "mysekaiFixtureMainGenreId": 2,
-      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiFixtureSubGenreId": 9,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_krcollect_fixture_room6"
     },
@@ -19862,7 +21407,7 @@
       "mysekaiFixtureType": "normal",
       "name": "버스 정류장",
       "mysekaiFixtureMainGenreId": 2,
-      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiFixtureSubGenreId": 9,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_krcollect_fixture_niwa4"
     },
@@ -19871,7 +21416,7 @@
       "mysekaiFixtureType": "normal",
       "name": "버스 정류장 표지판",
       "mysekaiFixtureMainGenreId": 2,
-      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiFixtureSubGenreId": 9,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_krcollect_fixture_niwa5"
     },
@@ -19880,9 +21425,72 @@
       "mysekaiFixtureType": "normal",
       "name": "버스 정류장 쓰레기통",
       "mysekaiFixtureMainGenreId": 2,
-      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiFixtureSubGenreId": 9,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_krcollect_fixture_niwa6"
+    },
+    {
+      "id": 90017,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스 선물 인형",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_krcollect_fixture_room7"
+    },
+    {
+      "id": 90018,
+      "mysekaiFixtureType": "normal",
+      "name": "비밀의 난로",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_krcollect_fixture_room8"
+    },
+    {
+      "id": 90019,
+      "mysekaiFixtureType": "normal",
+      "name": "비밀 소원",
+      "mysekaiFixtureMainGenreId": 4,
+      "mysekaiFixtureSubGenreId": 14,
+      "mysekaiSettableLayoutType": "wall",
+      "assetbundleName": "mdl_krcollect_fixture_room9"
+    },
+    {
+      "id": 90020,
+      "mysekaiFixtureType": "normal",
+      "name": "크리스마스 열차",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_krcollect_fixture_niwa7"
+    },
+    {
+      "id": 90021,
+      "mysekaiFixtureType": "normal",
+      "name": "세카이의 눈사람",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_krcollect_fixture_niwa8"
+    },
+    {
+      "id": 90022,
+      "mysekaiFixtureType": "normal",
+      "name": "산타의 우체통",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_krcollect_fixture_niwa9"
+    },
+    {
+      "id": 90023,
+      "mysekaiFixtureType": "normal",
+      "name": "선물을 위한 방향표",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 8,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_krcollect_fixture_niwa10"
     },
     {
       "id": 900002,
@@ -115273,6 +116881,827 @@
           "id": 7806,
           "assetbundleName": "mysekai/talk/scenario/talk",
           "lua": "mysekai_talk_020onsen_031_003"
+        }
+      ]
+    },
+    {
+      "id": 7260,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7807
+      ],
+      "characterUnitIds": [
+        1
+      ],
+      "talks": [
+        {
+          "id": 7807,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_001_001"
+        }
+      ]
+    },
+    {
+      "id": 7261,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7808
+      ],
+      "characterUnitIds": [
+        2
+      ],
+      "talks": [
+        {
+          "id": 7808,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_002_001"
+        }
+      ]
+    },
+    {
+      "id": 7262,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7809
+      ],
+      "characterUnitIds": [
+        3
+      ],
+      "talks": [
+        {
+          "id": 7809,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_003_001"
+        }
+      ]
+    },
+    {
+      "id": 7263,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7810
+      ],
+      "characterUnitIds": [
+        4
+      ],
+      "talks": [
+        {
+          "id": 7810,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_004_001"
+        }
+      ]
+    },
+    {
+      "id": 7264,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7811
+      ],
+      "characterUnitIds": [
+        5
+      ],
+      "talks": [
+        {
+          "id": 7811,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_005_001"
+        }
+      ]
+    },
+    {
+      "id": 7265,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7812
+      ],
+      "characterUnitIds": [
+        6
+      ],
+      "talks": [
+        {
+          "id": 7812,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_006_001"
+        }
+      ]
+    },
+    {
+      "id": 7266,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7813
+      ],
+      "characterUnitIds": [
+        7
+      ],
+      "talks": [
+        {
+          "id": 7813,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_007_001"
+        }
+      ]
+    },
+    {
+      "id": 7267,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7814
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 7814,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_008_001"
+        }
+      ]
+    },
+    {
+      "id": 7268,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7815
+      ],
+      "characterUnitIds": [
+        9
+      ],
+      "talks": [
+        {
+          "id": 7815,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_009_001"
+        }
+      ]
+    },
+    {
+      "id": 7269,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7816
+      ],
+      "characterUnitIds": [
+        10
+      ],
+      "talks": [
+        {
+          "id": 7816,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_010_001"
+        }
+      ]
+    },
+    {
+      "id": 7270,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7817
+      ],
+      "characterUnitIds": [
+        11
+      ],
+      "talks": [
+        {
+          "id": 7817,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_011_001"
+        }
+      ]
+    },
+    {
+      "id": 7271,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7818
+      ],
+      "characterUnitIds": [
+        12
+      ],
+      "talks": [
+        {
+          "id": 7818,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_012_001"
+        }
+      ]
+    },
+    {
+      "id": 7272,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7819
+      ],
+      "characterUnitIds": [
+        13
+      ],
+      "talks": [
+        {
+          "id": 7819,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_013_001"
+        }
+      ]
+    },
+    {
+      "id": 7273,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7820
+      ],
+      "characterUnitIds": [
+        14
+      ],
+      "talks": [
+        {
+          "id": 7820,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_014_001"
+        }
+      ]
+    },
+    {
+      "id": 7274,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7821
+      ],
+      "characterUnitIds": [
+        15
+      ],
+      "talks": [
+        {
+          "id": 7821,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_015_001"
+        }
+      ]
+    },
+    {
+      "id": 7275,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7822
+      ],
+      "characterUnitIds": [
+        16
+      ],
+      "talks": [
+        {
+          "id": 7822,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_016_001"
+        }
+      ]
+    },
+    {
+      "id": 7276,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7823
+      ],
+      "characterUnitIds": [
+        17
+      ],
+      "talks": [
+        {
+          "id": 7823,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_017_001"
+        }
+      ]
+    },
+    {
+      "id": 7277,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7824
+      ],
+      "characterUnitIds": [
+        18
+      ],
+      "talks": [
+        {
+          "id": 7824,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_018_001"
+        }
+      ]
+    },
+    {
+      "id": 7278,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7825
+      ],
+      "characterUnitIds": [
+        19
+      ],
+      "talks": [
+        {
+          "id": 7825,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_019_001"
+        }
+      ]
+    },
+    {
+      "id": 7279,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7826
+      ],
+      "characterUnitIds": [
+        20
+      ],
+      "talks": [
+        {
+          "id": 7826,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_020_001"
+        }
+      ]
+    },
+    {
+      "id": 7280,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7827
+      ],
+      "characterUnitIds": [
+        27
+      ],
+      "talks": [
+        {
+          "id": 7827,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_027_001"
+        }
+      ]
+    },
+    {
+      "id": 7281,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7828
+      ],
+      "characterUnitIds": [
+        42
+      ],
+      "talks": [
+        {
+          "id": 7828,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_042_001"
+        }
+      ]
+    },
+    {
+      "id": 7282,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7829
+      ],
+      "characterUnitIds": [
+        28
+      ],
+      "talks": [
+        {
+          "id": 7829,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_028_001"
+        }
+      ]
+    },
+    {
+      "id": 7283,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7830
+      ],
+      "characterUnitIds": [
+        33
+      ],
+      "talks": [
+        {
+          "id": 7830,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_033_001"
+        }
+      ]
+    },
+    {
+      "id": 7284,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7831
+      ],
+      "characterUnitIds": [
+        29
+      ],
+      "talks": [
+        {
+          "id": 7831,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_029_001"
+        }
+      ]
+    },
+    {
+      "id": 7285,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7832
+      ],
+      "characterUnitIds": [
+        39
+      ],
+      "talks": [
+        {
+          "id": 7832,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_039_001"
+        }
+      ]
+    },
+    {
+      "id": 7286,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7833
+      ],
+      "characterUnitIds": [
+        49
+      ],
+      "talks": [
+        {
+          "id": 7833,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_049_001"
+        }
+      ]
+    },
+    {
+      "id": 7287,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7834
+      ],
+      "characterUnitIds": [
+        30
+      ],
+      "talks": [
+        {
+          "id": 7834,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_030_001"
+        }
+      ]
+    },
+    {
+      "id": 7288,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7835
+      ],
+      "characterUnitIds": [
+        55
+      ],
+      "talks": [
+        {
+          "id": 7835,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_055_001"
+        }
+      ]
+    },
+    {
+      "id": 7289,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7836
+      ],
+      "characterUnitIds": [
+        31
+      ],
+      "talks": [
+        {
+          "id": 7836,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_031_001"
+        }
+      ]
+    },
+    {
+      "id": 7290,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7837
+      ],
+      "characterUnitIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "talks": [
+        {
+          "id": 7837,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_001"
+        }
+      ]
+    },
+    {
+      "id": 7291,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7838
+      ],
+      "characterUnitIds": [
+        27,
+        42
+      ],
+      "talks": [
+        {
+          "id": 7838,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_002"
+        }
+      ]
+    },
+    {
+      "id": 7292,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7839
+      ],
+      "characterUnitIds": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "talks": [
+        {
+          "id": 7839,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_003"
+        }
+      ]
+    },
+    {
+      "id": 7293,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7840
+      ],
+      "characterUnitIds": [
+        28,
+        33
+      ],
+      "talks": [
+        {
+          "id": 7840,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_004"
+        }
+      ]
+    },
+    {
+      "id": 7294,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7841
+      ],
+      "characterUnitIds": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "talks": [
+        {
+          "id": 7841,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_005"
+        }
+      ]
+    },
+    {
+      "id": 7295,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7842
+      ],
+      "characterUnitIds": [
+        29,
+        39,
+        49
+      ],
+      "talks": [
+        {
+          "id": 7842,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_006"
+        }
+      ]
+    },
+    {
+      "id": 7296,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7843
+      ],
+      "characterUnitIds": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "talks": [
+        {
+          "id": 7843,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_007"
+        }
+      ]
+    },
+    {
+      "id": 7297,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7844
+      ],
+      "characterUnitIds": [
+        30,
+        55
+      ],
+      "talks": [
+        {
+          "id": 7844,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_008"
+        }
+      ]
+    },
+    {
+      "id": 7298,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7845
+      ],
+      "characterUnitIds": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "talks": [
+        {
+          "id": 7845,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_009"
+        }
+      ]
+    },
+    {
+      "id": 7299,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7846
+      ],
+      "characterUnitIds": [
+        20,
+        31
+      ],
+      "talks": [
+        {
+          "id": 7846,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_010"
         }
       ]
     },
