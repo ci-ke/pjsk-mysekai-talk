@@ -7875,6 +7875,46 @@
       "fixtureName": "[暖呼呼溫泉]果汁牛奶"
     },
     {
+      "id": 1099,
+      "craftTargetId": 1099,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1099,
+      "fixtureName": "[聖誕]樹"
+    },
+    {
+      "id": 1100,
+      "craftTargetId": 1100,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1100,
+      "fixtureName": "[聖誕]雪橇"
+    },
+    {
+      "id": 1101,
+      "craftTargetId": 1101,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1101,
+      "fixtureName": "[聖誕]禮物"
+    },
+    {
+      "id": 1102,
+      "craftTargetId": 1102,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1102,
+      "fixtureName": "[聖誕]花圈"
+    },
+    {
+      "id": 1103,
+      "craftTargetId": 1103,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1103,
+      "fixtureName": "[聖誕]吊燈"
+    },
+    {
       "id": 1106,
       "craftTargetId": 1106,
       "isEnableSketch": false,
@@ -18753,6 +18793,51 @@
       "mysekaiFixtureSubGenreId": 13,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_ext0022_fixture_fruitmilk1"
+    },
+    {
+      "id": 1099,
+      "mysekaiFixtureType": "normal",
+      "name": "[聖誕]樹",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 7,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0023_fixture_tree1"
+    },
+    {
+      "id": 1100,
+      "mysekaiFixtureType": "normal",
+      "name": "[聖誕]雪橇",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0023_fixture_sled1"
+    },
+    {
+      "id": 1101,
+      "mysekaiFixtureType": "normal",
+      "name": "[聖誕]禮物",
+      "mysekaiFixtureMainGenreId": 3,
+      "mysekaiFixtureSubGenreId": 13,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0023_fixture_box1"
+    },
+    {
+      "id": 1102,
+      "mysekaiFixtureType": "normal",
+      "name": "[聖誕]花圈",
+      "mysekaiFixtureMainGenreId": 4,
+      "mysekaiFixtureSubGenreId": 14,
+      "mysekaiSettableLayoutType": "wall",
+      "assetbundleName": "mdl_ext0023_fixture_lease1"
+    },
+    {
+      "id": 1103,
+      "mysekaiFixtureType": "normal",
+      "name": "[聖誕]吊燈",
+      "mysekaiFixtureMainGenreId": 4,
+      "mysekaiFixtureSubGenreId": 14,
+      "mysekaiSettableLayoutType": "wall",
+      "assetbundleName": "mdl_ext0023_fixture_garland1"
     },
     {
       "id": 1106,
@@ -115304,6 +115389,827 @@
           "id": 7806,
           "assetbundleName": "mysekai/talk/scenario/talk",
           "lua": "mysekai_talk_020onsen_031_003"
+        }
+      ]
+    },
+    {
+      "id": 7260,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7807
+      ],
+      "characterUnitIds": [
+        1
+      ],
+      "talks": [
+        {
+          "id": 7807,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_001_001"
+        }
+      ]
+    },
+    {
+      "id": 7261,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7808
+      ],
+      "characterUnitIds": [
+        2
+      ],
+      "talks": [
+        {
+          "id": 7808,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_002_001"
+        }
+      ]
+    },
+    {
+      "id": 7262,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7809
+      ],
+      "characterUnitIds": [
+        3
+      ],
+      "talks": [
+        {
+          "id": 7809,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_003_001"
+        }
+      ]
+    },
+    {
+      "id": 7263,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7810
+      ],
+      "characterUnitIds": [
+        4
+      ],
+      "talks": [
+        {
+          "id": 7810,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_004_001"
+        }
+      ]
+    },
+    {
+      "id": 7264,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7811
+      ],
+      "characterUnitIds": [
+        5
+      ],
+      "talks": [
+        {
+          "id": 7811,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_005_001"
+        }
+      ]
+    },
+    {
+      "id": 7265,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7812
+      ],
+      "characterUnitIds": [
+        6
+      ],
+      "talks": [
+        {
+          "id": 7812,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_006_001"
+        }
+      ]
+    },
+    {
+      "id": 7266,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7813
+      ],
+      "characterUnitIds": [
+        7
+      ],
+      "talks": [
+        {
+          "id": 7813,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_007_001"
+        }
+      ]
+    },
+    {
+      "id": 7267,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7814
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 7814,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_008_001"
+        }
+      ]
+    },
+    {
+      "id": 7268,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7815
+      ],
+      "characterUnitIds": [
+        9
+      ],
+      "talks": [
+        {
+          "id": 7815,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_009_001"
+        }
+      ]
+    },
+    {
+      "id": 7269,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7816
+      ],
+      "characterUnitIds": [
+        10
+      ],
+      "talks": [
+        {
+          "id": 7816,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_010_001"
+        }
+      ]
+    },
+    {
+      "id": 7270,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7817
+      ],
+      "characterUnitIds": [
+        11
+      ],
+      "talks": [
+        {
+          "id": 7817,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_011_001"
+        }
+      ]
+    },
+    {
+      "id": 7271,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7818
+      ],
+      "characterUnitIds": [
+        12
+      ],
+      "talks": [
+        {
+          "id": 7818,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_012_001"
+        }
+      ]
+    },
+    {
+      "id": 7272,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7819
+      ],
+      "characterUnitIds": [
+        13
+      ],
+      "talks": [
+        {
+          "id": 7819,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_013_001"
+        }
+      ]
+    },
+    {
+      "id": 7273,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7820
+      ],
+      "characterUnitIds": [
+        14
+      ],
+      "talks": [
+        {
+          "id": 7820,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_014_001"
+        }
+      ]
+    },
+    {
+      "id": 7274,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7821
+      ],
+      "characterUnitIds": [
+        15
+      ],
+      "talks": [
+        {
+          "id": 7821,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_015_001"
+        }
+      ]
+    },
+    {
+      "id": 7275,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7822
+      ],
+      "characterUnitIds": [
+        16
+      ],
+      "talks": [
+        {
+          "id": 7822,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_016_001"
+        }
+      ]
+    },
+    {
+      "id": 7276,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7823
+      ],
+      "characterUnitIds": [
+        17
+      ],
+      "talks": [
+        {
+          "id": 7823,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_017_001"
+        }
+      ]
+    },
+    {
+      "id": 7277,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7824
+      ],
+      "characterUnitIds": [
+        18
+      ],
+      "talks": [
+        {
+          "id": 7824,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_018_001"
+        }
+      ]
+    },
+    {
+      "id": 7278,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7825
+      ],
+      "characterUnitIds": [
+        19
+      ],
+      "talks": [
+        {
+          "id": 7825,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_019_001"
+        }
+      ]
+    },
+    {
+      "id": 7279,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7826
+      ],
+      "characterUnitIds": [
+        20
+      ],
+      "talks": [
+        {
+          "id": 7826,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_020_001"
+        }
+      ]
+    },
+    {
+      "id": 7280,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7827
+      ],
+      "characterUnitIds": [
+        27
+      ],
+      "talks": [
+        {
+          "id": 7827,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_027_001"
+        }
+      ]
+    },
+    {
+      "id": 7281,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7828
+      ],
+      "characterUnitIds": [
+        42
+      ],
+      "talks": [
+        {
+          "id": 7828,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_042_001"
+        }
+      ]
+    },
+    {
+      "id": 7282,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7829
+      ],
+      "characterUnitIds": [
+        28
+      ],
+      "talks": [
+        {
+          "id": 7829,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_028_001"
+        }
+      ]
+    },
+    {
+      "id": 7283,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7830
+      ],
+      "characterUnitIds": [
+        33
+      ],
+      "talks": [
+        {
+          "id": 7830,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_033_001"
+        }
+      ]
+    },
+    {
+      "id": 7284,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7831
+      ],
+      "characterUnitIds": [
+        29
+      ],
+      "talks": [
+        {
+          "id": 7831,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_029_001"
+        }
+      ]
+    },
+    {
+      "id": 7285,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7832
+      ],
+      "characterUnitIds": [
+        39
+      ],
+      "talks": [
+        {
+          "id": 7832,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_039_001"
+        }
+      ]
+    },
+    {
+      "id": 7286,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7833
+      ],
+      "characterUnitIds": [
+        49
+      ],
+      "talks": [
+        {
+          "id": 7833,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_049_001"
+        }
+      ]
+    },
+    {
+      "id": 7287,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7834
+      ],
+      "characterUnitIds": [
+        30
+      ],
+      "talks": [
+        {
+          "id": 7834,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_030_001"
+        }
+      ]
+    },
+    {
+      "id": 7288,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1101
+      ],
+      "talkIds": [
+        7835
+      ],
+      "characterUnitIds": [
+        55
+      ],
+      "talks": [
+        {
+          "id": 7835,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_055_001"
+        }
+      ]
+    },
+    {
+      "id": 7289,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1100
+      ],
+      "talkIds": [
+        7836
+      ],
+      "characterUnitIds": [
+        31
+      ],
+      "talks": [
+        {
+          "id": 7836,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_031_001"
+        }
+      ]
+    },
+    {
+      "id": 7290,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7837
+      ],
+      "characterUnitIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "talks": [
+        {
+          "id": 7837,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_001"
+        }
+      ]
+    },
+    {
+      "id": 7291,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7838
+      ],
+      "characterUnitIds": [
+        27,
+        42
+      ],
+      "talks": [
+        {
+          "id": 7838,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_002"
+        }
+      ]
+    },
+    {
+      "id": 7292,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7839
+      ],
+      "characterUnitIds": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "talks": [
+        {
+          "id": 7839,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_003"
+        }
+      ]
+    },
+    {
+      "id": 7293,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7840
+      ],
+      "characterUnitIds": [
+        28,
+        33
+      ],
+      "talks": [
+        {
+          "id": 7840,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_004"
+        }
+      ]
+    },
+    {
+      "id": 7294,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7841
+      ],
+      "characterUnitIds": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "talks": [
+        {
+          "id": 7841,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_005"
+        }
+      ]
+    },
+    {
+      "id": 7295,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7842
+      ],
+      "characterUnitIds": [
+        29,
+        39,
+        49
+      ],
+      "talks": [
+        {
+          "id": 7842,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_006"
+        }
+      ]
+    },
+    {
+      "id": 7296,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7843
+      ],
+      "characterUnitIds": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "talks": [
+        {
+          "id": 7843,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_007"
+        }
+      ]
+    },
+    {
+      "id": 7297,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7844
+      ],
+      "characterUnitIds": [
+        30,
+        55
+      ],
+      "talks": [
+        {
+          "id": 7844,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_008"
+        }
+      ]
+    },
+    {
+      "id": 7298,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7845
+      ],
+      "characterUnitIds": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "talks": [
+        {
+          "id": 7845,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_009"
+        }
+      ]
+    },
+    {
+      "id": 7299,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1099
+      ],
+      "talkIds": [
+        7846
+      ],
+      "characterUnitIds": [
+        20,
+        31
+      ],
+      "talks": [
+        {
+          "id": 7846,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2025_099_010"
         }
       ]
     },

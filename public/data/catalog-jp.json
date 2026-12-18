@@ -13307,6 +13307,38 @@
       "fixtureName": "みんなの教室の掃除ロッカー"
     },
     {
+      "id": 1835,
+      "craftTargetId": 1835,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1835,
+      "fixtureName": "クリスマスの壁"
+    },
+    {
+      "id": 1836,
+      "craftTargetId": 1836,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1836,
+      "fixtureName": "クリスマスのクッション付きソファ"
+    },
+    {
+      "id": 1837,
+      "craftTargetId": 1837,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1837,
+      "fixtureName": "トナカイのぬいぐるみ"
+    },
+    {
+      "id": 1838,
+      "craftTargetId": 1838,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1838,
+      "fixtureName": "サンタくまのBIGぬいぐるみ"
+    },
+    {
       "id": 1845,
       "craftTargetId": 1845,
       "isEnableSketch": false,
@@ -13619,6 +13651,94 @@
       "fixtureName": "[リミテッドスタイル vol.5] KAITOのぬいぐるみ/L"
     },
     {
+      "id": 1886,
+      "craftTargetId": 1886,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1886,
+      "fixtureName": "アイスガーデンの城"
+    },
+    {
+      "id": 1887,
+      "craftTargetId": 1887,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1887,
+      "fixtureName": "アイスガーデンの池"
+    },
+    {
+      "id": 1888,
+      "craftTargetId": 1888,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1888,
+      "fixtureName": "アイスガーデンの木"
+    },
+    {
+      "id": 1889,
+      "craftTargetId": 1889,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1889,
+      "fixtureName": "アイスガーデンの噴水"
+    },
+    {
+      "id": 1890,
+      "craftTargetId": 1890,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1890,
+      "fixtureName": "アイスガーデンの月光花"
+    },
+    {
+      "id": 1891,
+      "craftTargetId": 1891,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1891,
+      "fixtureName": "アイスガーデンの橋"
+    },
+    {
+      "id": 1892,
+      "craftTargetId": 1892,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1892,
+      "fixtureName": "アイスガーデンの結晶"
+    },
+    {
+      "id": 1893,
+      "craftTargetId": 1893,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1893,
+      "fixtureName": "アイスガーデンの氷水のラグ"
+    },
+    {
+      "id": 1894,
+      "craftTargetId": 1894,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1894,
+      "fixtureName": "アイスガーデンの氷のラグ"
+    },
+    {
+      "id": 1895,
+      "craftTargetId": 1895,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1895,
+      "fixtureName": "氷のブロック 1x1"
+    },
+    {
+      "id": 1896,
+      "craftTargetId": 1896,
+      "isEnableSketch": true,
+      "isObtainedByConvert": true,
+      "fixtureId": 1896,
+      "fixtureName": "氷のブロック 2x2"
+    },
+    {
       "id": 1909,
       "craftTargetId": 1909,
       "isEnableSketch": false,
@@ -13770,6 +13890,24 @@
       "isObtainedByConvert": false,
       "fixtureId": 900002,
       "fixtureName": "ゲート"
+    },
+    {
+      "id": -1844,
+      "craftTargetId": 1844,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1844,
+      "fixtureName": "バーチャル・シンガーのレコードプレーヤー"
+    },
+    {
+      "id": -1843,
+      "craftTargetId": 1843,
+      "isVirtual": true,
+      "isEnableSketch": false,
+      "isObtainedByConvert": false,
+      "fixtureId": 1843,
+      "fixtureName": "25時、ナイトコードで。のレコードプレーヤー"
     },
     {
       "id": -1842,
@@ -29785,6 +29923,42 @@
       "assetbundleName": "mdl_ext0033_fixture_locker1"
     },
     {
+      "id": 1835,
+      "mysekaiFixtureType": "surface_appearance",
+      "name": "クリスマスの壁",
+      "mysekaiFixtureMainGenreId": 7,
+      "mysekaiFixtureSubGenreId": 19,
+      "mysekaiSettableLayoutType": "wall_appearance",
+      "assetbundleName": "ext0034"
+    },
+    {
+      "id": 1836,
+      "mysekaiFixtureType": "normal",
+      "name": "クリスマスのクッション付きソファ",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 4,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0034_fixture_sofa1"
+    },
+    {
+      "id": 1837,
+      "mysekaiFixtureType": "normal",
+      "name": "トナカイのぬいぐるみ",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0034_fixture_reindeer1"
+    },
+    {
+      "id": 1838,
+      "mysekaiFixtureType": "normal",
+      "name": "サンタくまのBIGぬいぐるみ",
+      "mysekaiFixtureMainGenreId": 29,
+      "mysekaiFixtureSubGenreId": 10,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_ext0034_fixture_stuffedbear1"
+    },
+    {
       "id": 1839,
       "mysekaiFixtureType": "system",
       "name": "Leo/needのレコードプレーヤー",
@@ -29819,6 +29993,24 @@
       "mysekaiFixtureSubGenreId": 8,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_chr0006_system_wns1"
+    },
+    {
+      "id": 1843,
+      "mysekaiFixtureType": "system",
+      "name": "25時、ナイトコードで。のレコードプレーヤー",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 8,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_chr0006_system_nig1"
+    },
+    {
+      "id": 1844,
+      "mysekaiFixtureType": "system",
+      "name": "バーチャル・シンガーのレコードプレーヤー",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 8,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_chr0006_system_ppr1"
     },
     {
       "id": 1845,
@@ -30170,6 +30362,105 @@
       "mysekaiFixtureSubGenreId": 10,
       "mysekaiSettableLayoutType": "floor",
       "assetbundleName": "mdl_pas126_fixture_doll6large"
+    },
+    {
+      "id": 1886,
+      "mysekaiFixtureType": "system",
+      "name": "アイスガーデンの城",
+      "mysekaiFixtureMainGenreId": 11,
+      "mysekaiFixtureSubGenreId": 24,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_house_house1"
+    },
+    {
+      "id": 1887,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの池",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_pierce_pond1"
+    },
+    {
+      "id": 1888,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの木",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_fixture_tree1"
+    },
+    {
+      "id": 1889,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの噴水",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_fixture_fountain1"
+    },
+    {
+      "id": 1890,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの月光花",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_fixture_flower1"
+    },
+    {
+      "id": 1891,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの橋",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_fixture_bridge1"
+    },
+    {
+      "id": 1892,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの結晶",
+      "mysekaiFixtureMainGenreId": 2,
+      "mysekaiFixtureSubGenreId": 9,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_env0013_fixture_quartz1"
+    },
+    {
+      "id": 1893,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの氷水のラグ",
+      "mysekaiFixtureMainGenreId": 9,
+      "mysekaiFixtureSubGenreId": 21,
+      "mysekaiSettableLayoutType": "rug",
+      "assetbundleName": "mdl_env0013_rug_rug1"
+    },
+    {
+      "id": 1894,
+      "mysekaiFixtureType": "normal",
+      "name": "アイスガーデンの氷のラグ",
+      "mysekaiFixtureMainGenreId": 9,
+      "mysekaiFixtureSubGenreId": 21,
+      "mysekaiSettableLayoutType": "rug",
+      "assetbundleName": "mdl_env0013_rug_rug2"
+    },
+    {
+      "id": 1895,
+      "mysekaiFixtureType": "normal",
+      "name": "氷のブロック 1x1",
+      "mysekaiFixtureMainGenreId": 32,
+      "mysekaiFixtureSubGenreId": 35,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_non3001_block_ice1"
+    },
+    {
+      "id": 1896,
+      "mysekaiFixtureType": "normal",
+      "name": "氷のブロック 2x2",
+      "mysekaiFixtureMainGenreId": 32,
+      "mysekaiFixtureSubGenreId": 35,
+      "mysekaiSettableLayoutType": "floor",
+      "assetbundleName": "mdl_non3001_block_ice2"
     },
     {
       "id": 1909,
@@ -141877,6 +142168,2406 @@
           "id": 8884,
           "assetbundleName": "mysekai/talk/scenario/talk",
           "lua": "mysekai_talk_birthday2026_008_004"
+        }
+      ]
+    },
+    {
+      "id": 8340,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8887
+      ],
+      "characterUnitIds": [
+        1
+      ],
+      "talks": [
+        {
+          "id": 8887,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_001_001"
+        }
+      ]
+    },
+    {
+      "id": 8341,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8888
+      ],
+      "characterUnitIds": [
+        2
+      ],
+      "talks": [
+        {
+          "id": 8888,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_002_001"
+        }
+      ]
+    },
+    {
+      "id": 8342,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8889
+      ],
+      "characterUnitIds": [
+        3
+      ],
+      "talks": [
+        {
+          "id": 8889,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_003_001"
+        }
+      ]
+    },
+    {
+      "id": 8343,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8890
+      ],
+      "characterUnitIds": [
+        4
+      ],
+      "talks": [
+        {
+          "id": 8890,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_004_001"
+        }
+      ]
+    },
+    {
+      "id": 8344,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8891
+      ],
+      "characterUnitIds": [
+        5
+      ],
+      "talks": [
+        {
+          "id": 8891,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_005_001"
+        }
+      ]
+    },
+    {
+      "id": 8345,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8892
+      ],
+      "characterUnitIds": [
+        6
+      ],
+      "talks": [
+        {
+          "id": 8892,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_006_001"
+        }
+      ]
+    },
+    {
+      "id": 8346,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8893
+      ],
+      "characterUnitIds": [
+        7
+      ],
+      "talks": [
+        {
+          "id": 8893,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_007_001"
+        }
+      ]
+    },
+    {
+      "id": 8347,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8894
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 8894,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_008_001"
+        }
+      ]
+    },
+    {
+      "id": 8348,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8895
+      ],
+      "characterUnitIds": [
+        9
+      ],
+      "talks": [
+        {
+          "id": 8895,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_009_001"
+        }
+      ]
+    },
+    {
+      "id": 8349,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8896
+      ],
+      "characterUnitIds": [
+        10
+      ],
+      "talks": [
+        {
+          "id": 8896,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_010_001"
+        }
+      ]
+    },
+    {
+      "id": 8350,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8897
+      ],
+      "characterUnitIds": [
+        11
+      ],
+      "talks": [
+        {
+          "id": 8897,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_011_001"
+        }
+      ]
+    },
+    {
+      "id": 8351,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8898
+      ],
+      "characterUnitIds": [
+        12
+      ],
+      "talks": [
+        {
+          "id": 8898,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_012_001"
+        }
+      ]
+    },
+    {
+      "id": 8352,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8899
+      ],
+      "characterUnitIds": [
+        13
+      ],
+      "talks": [
+        {
+          "id": 8899,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_013_001"
+        }
+      ]
+    },
+    {
+      "id": 8353,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8900
+      ],
+      "characterUnitIds": [
+        14
+      ],
+      "talks": [
+        {
+          "id": 8900,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_014_001"
+        }
+      ]
+    },
+    {
+      "id": 8354,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8901
+      ],
+      "characterUnitIds": [
+        15
+      ],
+      "talks": [
+        {
+          "id": 8901,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_015_001"
+        }
+      ]
+    },
+    {
+      "id": 8355,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8902
+      ],
+      "characterUnitIds": [
+        16
+      ],
+      "talks": [
+        {
+          "id": 8902,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_016_001"
+        }
+      ]
+    },
+    {
+      "id": 8356,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8903
+      ],
+      "characterUnitIds": [
+        17
+      ],
+      "talks": [
+        {
+          "id": 8903,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_017_001"
+        }
+      ]
+    },
+    {
+      "id": 8357,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8904
+      ],
+      "characterUnitIds": [
+        18
+      ],
+      "talks": [
+        {
+          "id": 8904,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_018_001"
+        }
+      ]
+    },
+    {
+      "id": 8358,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8905
+      ],
+      "characterUnitIds": [
+        19
+      ],
+      "talks": [
+        {
+          "id": 8905,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_019_001"
+        }
+      ]
+    },
+    {
+      "id": 8359,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8906
+      ],
+      "characterUnitIds": [
+        20
+      ],
+      "talks": [
+        {
+          "id": 8906,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_020_001"
+        }
+      ]
+    },
+    {
+      "id": 8360,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8907
+      ],
+      "characterUnitIds": [
+        27
+      ],
+      "talks": [
+        {
+          "id": 8907,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_027_001"
+        }
+      ]
+    },
+    {
+      "id": 8361,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8908
+      ],
+      "characterUnitIds": [
+        42
+      ],
+      "talks": [
+        {
+          "id": 8908,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_042_001"
+        }
+      ]
+    },
+    {
+      "id": 8362,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8909
+      ],
+      "characterUnitIds": [
+        28
+      ],
+      "talks": [
+        {
+          "id": 8909,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_028_001"
+        }
+      ]
+    },
+    {
+      "id": 8363,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8910
+      ],
+      "characterUnitIds": [
+        33
+      ],
+      "talks": [
+        {
+          "id": 8910,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_033_001"
+        }
+      ]
+    },
+    {
+      "id": 8364,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8911
+      ],
+      "characterUnitIds": [
+        29
+      ],
+      "talks": [
+        {
+          "id": 8911,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_029_001"
+        }
+      ]
+    },
+    {
+      "id": 8365,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8912
+      ],
+      "characterUnitIds": [
+        39
+      ],
+      "talks": [
+        {
+          "id": 8912,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_039_001"
+        }
+      ]
+    },
+    {
+      "id": 8366,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8913
+      ],
+      "characterUnitIds": [
+        49
+      ],
+      "talks": [
+        {
+          "id": 8913,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_049_001"
+        }
+      ]
+    },
+    {
+      "id": 8367,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8914
+      ],
+      "characterUnitIds": [
+        30
+      ],
+      "talks": [
+        {
+          "id": 8914,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_030_001"
+        }
+      ]
+    },
+    {
+      "id": 8368,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8915
+      ],
+      "characterUnitIds": [
+        55
+      ],
+      "talks": [
+        {
+          "id": 8915,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_055_001"
+        }
+      ]
+    },
+    {
+      "id": 8369,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1838
+      ],
+      "talkIds": [
+        8916
+      ],
+      "characterUnitIds": [
+        31
+      ],
+      "talks": [
+        {
+          "id": 8916,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_christmas2026_031_001"
+        }
+      ]
+    },
+    {
+      "id": 8370,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8917
+      ],
+      "characterUnitIds": [
+        1
+      ],
+      "talks": [
+        {
+          "id": 8917,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_001_001"
+        }
+      ]
+    },
+    {
+      "id": 8371,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8918
+      ],
+      "characterUnitIds": [
+        1
+      ],
+      "talks": [
+        {
+          "id": 8918,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_001_002"
+        }
+      ]
+    },
+    {
+      "id": 8372,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8919
+      ],
+      "characterUnitIds": [
+        1
+      ],
+      "talks": [
+        {
+          "id": 8919,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_001_003"
+        }
+      ]
+    },
+    {
+      "id": 8373,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8920
+      ],
+      "characterUnitIds": [
+        2
+      ],
+      "talks": [
+        {
+          "id": 8920,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_002_001"
+        }
+      ]
+    },
+    {
+      "id": 8374,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8921
+      ],
+      "characterUnitIds": [
+        2
+      ],
+      "talks": [
+        {
+          "id": 8921,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_002_002"
+        }
+      ]
+    },
+    {
+      "id": 8375,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8922
+      ],
+      "characterUnitIds": [
+        2
+      ],
+      "talks": [
+        {
+          "id": 8922,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_002_003"
+        }
+      ]
+    },
+    {
+      "id": 8376,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8923
+      ],
+      "characterUnitIds": [
+        3
+      ],
+      "talks": [
+        {
+          "id": 8923,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_003_001"
+        }
+      ]
+    },
+    {
+      "id": 8377,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8924
+      ],
+      "characterUnitIds": [
+        3
+      ],
+      "talks": [
+        {
+          "id": 8924,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_003_002"
+        }
+      ]
+    },
+    {
+      "id": 8378,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8925
+      ],
+      "characterUnitIds": [
+        3
+      ],
+      "talks": [
+        {
+          "id": 8925,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_003_003"
+        }
+      ]
+    },
+    {
+      "id": 8379,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8926
+      ],
+      "characterUnitIds": [
+        4
+      ],
+      "talks": [
+        {
+          "id": 8926,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_004_001"
+        }
+      ]
+    },
+    {
+      "id": 8380,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8927
+      ],
+      "characterUnitIds": [
+        4
+      ],
+      "talks": [
+        {
+          "id": 8927,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_004_002"
+        }
+      ]
+    },
+    {
+      "id": 8381,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8928
+      ],
+      "characterUnitIds": [
+        4
+      ],
+      "talks": [
+        {
+          "id": 8928,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_004_003"
+        }
+      ]
+    },
+    {
+      "id": 8382,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8929
+      ],
+      "characterUnitIds": [
+        5
+      ],
+      "talks": [
+        {
+          "id": 8929,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_005_001"
+        }
+      ]
+    },
+    {
+      "id": 8383,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8930
+      ],
+      "characterUnitIds": [
+        5
+      ],
+      "talks": [
+        {
+          "id": 8930,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_005_002"
+        }
+      ]
+    },
+    {
+      "id": 8384,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8931
+      ],
+      "characterUnitIds": [
+        5
+      ],
+      "talks": [
+        {
+          "id": 8931,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_005_003"
+        }
+      ]
+    },
+    {
+      "id": 8385,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8932
+      ],
+      "characterUnitIds": [
+        6
+      ],
+      "talks": [
+        {
+          "id": 8932,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_006_001"
+        }
+      ]
+    },
+    {
+      "id": 8386,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8933
+      ],
+      "characterUnitIds": [
+        6
+      ],
+      "talks": [
+        {
+          "id": 8933,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_006_002"
+        }
+      ]
+    },
+    {
+      "id": 8387,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8934
+      ],
+      "characterUnitIds": [
+        6
+      ],
+      "talks": [
+        {
+          "id": 8934,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_006_003"
+        }
+      ]
+    },
+    {
+      "id": 8388,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8935
+      ],
+      "characterUnitIds": [
+        7
+      ],
+      "talks": [
+        {
+          "id": 8935,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_007_001"
+        }
+      ]
+    },
+    {
+      "id": 8389,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8936
+      ],
+      "characterUnitIds": [
+        7
+      ],
+      "talks": [
+        {
+          "id": 8936,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_007_002"
+        }
+      ]
+    },
+    {
+      "id": 8390,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8937
+      ],
+      "characterUnitIds": [
+        7
+      ],
+      "talks": [
+        {
+          "id": 8937,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_007_003"
+        }
+      ]
+    },
+    {
+      "id": 8391,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8938
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 8938,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_008_001"
+        }
+      ]
+    },
+    {
+      "id": 8392,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8939
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 8939,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_008_002"
+        }
+      ]
+    },
+    {
+      "id": 8393,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8940
+      ],
+      "characterUnitIds": [
+        8
+      ],
+      "talks": [
+        {
+          "id": 8940,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_008_003"
+        }
+      ]
+    },
+    {
+      "id": 8394,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8941
+      ],
+      "characterUnitIds": [
+        9
+      ],
+      "talks": [
+        {
+          "id": 8941,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_009_001"
+        }
+      ]
+    },
+    {
+      "id": 8395,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8942
+      ],
+      "characterUnitIds": [
+        9
+      ],
+      "talks": [
+        {
+          "id": 8942,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_009_002"
+        }
+      ]
+    },
+    {
+      "id": 8396,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8943
+      ],
+      "characterUnitIds": [
+        9
+      ],
+      "talks": [
+        {
+          "id": 8943,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_009_003"
+        }
+      ]
+    },
+    {
+      "id": 8397,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8944
+      ],
+      "characterUnitIds": [
+        10
+      ],
+      "talks": [
+        {
+          "id": 8944,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_010_001"
+        }
+      ]
+    },
+    {
+      "id": 8398,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8945
+      ],
+      "characterUnitIds": [
+        10
+      ],
+      "talks": [
+        {
+          "id": 8945,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_010_002"
+        }
+      ]
+    },
+    {
+      "id": 8399,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8946
+      ],
+      "characterUnitIds": [
+        10
+      ],
+      "talks": [
+        {
+          "id": 8946,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_010_003"
+        }
+      ]
+    },
+    {
+      "id": 8400,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8947
+      ],
+      "characterUnitIds": [
+        11
+      ],
+      "talks": [
+        {
+          "id": 8947,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_011_001"
+        }
+      ]
+    },
+    {
+      "id": 8401,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8948
+      ],
+      "characterUnitIds": [
+        11
+      ],
+      "talks": [
+        {
+          "id": 8948,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_011_002"
+        }
+      ]
+    },
+    {
+      "id": 8402,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8949
+      ],
+      "characterUnitIds": [
+        11
+      ],
+      "talks": [
+        {
+          "id": 8949,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_011_003"
+        }
+      ]
+    },
+    {
+      "id": 8403,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8950
+      ],
+      "characterUnitIds": [
+        12
+      ],
+      "talks": [
+        {
+          "id": 8950,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_012_001"
+        }
+      ]
+    },
+    {
+      "id": 8404,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8951
+      ],
+      "characterUnitIds": [
+        12
+      ],
+      "talks": [
+        {
+          "id": 8951,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_012_002"
+        }
+      ]
+    },
+    {
+      "id": 8405,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8952
+      ],
+      "characterUnitIds": [
+        12
+      ],
+      "talks": [
+        {
+          "id": 8952,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_012_003"
+        }
+      ]
+    },
+    {
+      "id": 8406,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8953
+      ],
+      "characterUnitIds": [
+        13
+      ],
+      "talks": [
+        {
+          "id": 8953,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_013_001"
+        }
+      ]
+    },
+    {
+      "id": 8407,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8954
+      ],
+      "characterUnitIds": [
+        13
+      ],
+      "talks": [
+        {
+          "id": 8954,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_013_002"
+        }
+      ]
+    },
+    {
+      "id": 8408,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8955
+      ],
+      "characterUnitIds": [
+        13
+      ],
+      "talks": [
+        {
+          "id": 8955,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_013_003"
+        }
+      ]
+    },
+    {
+      "id": 8409,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8956
+      ],
+      "characterUnitIds": [
+        14
+      ],
+      "talks": [
+        {
+          "id": 8956,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_014_001"
+        }
+      ]
+    },
+    {
+      "id": 8410,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8957
+      ],
+      "characterUnitIds": [
+        14
+      ],
+      "talks": [
+        {
+          "id": 8957,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_014_002"
+        }
+      ]
+    },
+    {
+      "id": 8411,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8958
+      ],
+      "characterUnitIds": [
+        14
+      ],
+      "talks": [
+        {
+          "id": 8958,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_014_003"
+        }
+      ]
+    },
+    {
+      "id": 8412,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8959
+      ],
+      "characterUnitIds": [
+        15
+      ],
+      "talks": [
+        {
+          "id": 8959,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_015_001"
+        }
+      ]
+    },
+    {
+      "id": 8413,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8960
+      ],
+      "characterUnitIds": [
+        15
+      ],
+      "talks": [
+        {
+          "id": 8960,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_015_002"
+        }
+      ]
+    },
+    {
+      "id": 8414,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8961
+      ],
+      "characterUnitIds": [
+        15
+      ],
+      "talks": [
+        {
+          "id": 8961,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_015_003"
+        }
+      ]
+    },
+    {
+      "id": 8415,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8962
+      ],
+      "characterUnitIds": [
+        16
+      ],
+      "talks": [
+        {
+          "id": 8962,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_016_001"
+        }
+      ]
+    },
+    {
+      "id": 8416,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8963
+      ],
+      "characterUnitIds": [
+        16
+      ],
+      "talks": [
+        {
+          "id": 8963,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_016_002"
+        }
+      ]
+    },
+    {
+      "id": 8417,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8964
+      ],
+      "characterUnitIds": [
+        16
+      ],
+      "talks": [
+        {
+          "id": 8964,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_016_003"
+        }
+      ]
+    },
+    {
+      "id": 8418,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8965
+      ],
+      "characterUnitIds": [
+        17
+      ],
+      "talks": [
+        {
+          "id": 8965,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_017_001"
+        }
+      ]
+    },
+    {
+      "id": 8419,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8966
+      ],
+      "characterUnitIds": [
+        17
+      ],
+      "talks": [
+        {
+          "id": 8966,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_017_002"
+        }
+      ]
+    },
+    {
+      "id": 8420,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8967
+      ],
+      "characterUnitIds": [
+        17
+      ],
+      "talks": [
+        {
+          "id": 8967,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_017_003"
+        }
+      ]
+    },
+    {
+      "id": 8421,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8968
+      ],
+      "characterUnitIds": [
+        18
+      ],
+      "talks": [
+        {
+          "id": 8968,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_018_001"
+        }
+      ]
+    },
+    {
+      "id": 8422,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8969
+      ],
+      "characterUnitIds": [
+        18
+      ],
+      "talks": [
+        {
+          "id": 8969,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_018_002"
+        }
+      ]
+    },
+    {
+      "id": 8423,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8970
+      ],
+      "characterUnitIds": [
+        18
+      ],
+      "talks": [
+        {
+          "id": 8970,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_018_003"
+        }
+      ]
+    },
+    {
+      "id": 8424,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8971
+      ],
+      "characterUnitIds": [
+        19
+      ],
+      "talks": [
+        {
+          "id": 8971,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_019_001"
+        }
+      ]
+    },
+    {
+      "id": 8425,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8972
+      ],
+      "characterUnitIds": [
+        19
+      ],
+      "talks": [
+        {
+          "id": 8972,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_019_002"
+        }
+      ]
+    },
+    {
+      "id": 8426,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8973
+      ],
+      "characterUnitIds": [
+        19
+      ],
+      "talks": [
+        {
+          "id": 8973,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_019_003"
+        }
+      ]
+    },
+    {
+      "id": 8427,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8974
+      ],
+      "characterUnitIds": [
+        20
+      ],
+      "talks": [
+        {
+          "id": 8974,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_020_001"
+        }
+      ]
+    },
+    {
+      "id": 8428,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8975
+      ],
+      "characterUnitIds": [
+        20
+      ],
+      "talks": [
+        {
+          "id": 8975,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_020_002"
+        }
+      ]
+    },
+    {
+      "id": 8429,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8976
+      ],
+      "characterUnitIds": [
+        20
+      ],
+      "talks": [
+        {
+          "id": 8976,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_020_003"
+        }
+      ]
+    },
+    {
+      "id": 8430,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8977
+      ],
+      "characterUnitIds": [
+        27
+      ],
+      "talks": [
+        {
+          "id": 8977,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_027_001"
+        }
+      ]
+    },
+    {
+      "id": 8431,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8978
+      ],
+      "characterUnitIds": [
+        27
+      ],
+      "talks": [
+        {
+          "id": 8978,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_027_002"
+        }
+      ]
+    },
+    {
+      "id": 8432,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8979
+      ],
+      "characterUnitIds": [
+        27
+      ],
+      "talks": [
+        {
+          "id": 8979,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_027_003"
+        }
+      ]
+    },
+    {
+      "id": 8433,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8980
+      ],
+      "characterUnitIds": [
+        42
+      ],
+      "talks": [
+        {
+          "id": 8980,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_042_001"
+        }
+      ]
+    },
+    {
+      "id": 8434,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8981
+      ],
+      "characterUnitIds": [
+        42
+      ],
+      "talks": [
+        {
+          "id": 8981,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_042_002"
+        }
+      ]
+    },
+    {
+      "id": 8435,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8982
+      ],
+      "characterUnitIds": [
+        42
+      ],
+      "talks": [
+        {
+          "id": 8982,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_042_003"
+        }
+      ]
+    },
+    {
+      "id": 8436,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8983
+      ],
+      "characterUnitIds": [
+        28
+      ],
+      "talks": [
+        {
+          "id": 8983,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_028_001"
+        }
+      ]
+    },
+    {
+      "id": 8437,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8984
+      ],
+      "characterUnitIds": [
+        28
+      ],
+      "talks": [
+        {
+          "id": 8984,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_028_002"
+        }
+      ]
+    },
+    {
+      "id": 8438,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8985
+      ],
+      "characterUnitIds": [
+        28
+      ],
+      "talks": [
+        {
+          "id": 8985,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_028_003"
+        }
+      ]
+    },
+    {
+      "id": 8439,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8986
+      ],
+      "characterUnitIds": [
+        33
+      ],
+      "talks": [
+        {
+          "id": 8986,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_033_001"
+        }
+      ]
+    },
+    {
+      "id": 8440,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8987
+      ],
+      "characterUnitIds": [
+        33
+      ],
+      "talks": [
+        {
+          "id": 8987,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_033_002"
+        }
+      ]
+    },
+    {
+      "id": 8441,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8988
+      ],
+      "characterUnitIds": [
+        33
+      ],
+      "talks": [
+        {
+          "id": 8988,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_033_003"
+        }
+      ]
+    },
+    {
+      "id": 8442,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8989
+      ],
+      "characterUnitIds": [
+        29
+      ],
+      "talks": [
+        {
+          "id": 8989,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_029_001"
+        }
+      ]
+    },
+    {
+      "id": 8443,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        8990
+      ],
+      "characterUnitIds": [
+        29
+      ],
+      "talks": [
+        {
+          "id": 8990,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_029_002"
+        }
+      ]
+    },
+    {
+      "id": 8444,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8991
+      ],
+      "characterUnitIds": [
+        29
+      ],
+      "talks": [
+        {
+          "id": 8991,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_029_003"
+        }
+      ]
+    },
+    {
+      "id": 8445,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8992
+      ],
+      "characterUnitIds": [
+        39
+      ],
+      "talks": [
+        {
+          "id": 8992,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_039_001"
+        }
+      ]
+    },
+    {
+      "id": 8446,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8993
+      ],
+      "characterUnitIds": [
+        39
+      ],
+      "talks": [
+        {
+          "id": 8993,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_039_002"
+        }
+      ]
+    },
+    {
+      "id": 8447,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        8994
+      ],
+      "characterUnitIds": [
+        39
+      ],
+      "talks": [
+        {
+          "id": 8994,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_039_003"
+        }
+      ]
+    },
+    {
+      "id": 8448,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8995
+      ],
+      "characterUnitIds": [
+        49
+      ],
+      "talks": [
+        {
+          "id": 8995,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_049_001"
+        }
+      ]
+    },
+    {
+      "id": 8449,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8996
+      ],
+      "characterUnitIds": [
+        49
+      ],
+      "talks": [
+        {
+          "id": 8996,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_049_002"
+        }
+      ]
+    },
+    {
+      "id": 8450,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        8997
+      ],
+      "characterUnitIds": [
+        49
+      ],
+      "talks": [
+        {
+          "id": 8997,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_049_003"
+        }
+      ]
+    },
+    {
+      "id": 8451,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        8998
+      ],
+      "characterUnitIds": [
+        30
+      ],
+      "talks": [
+        {
+          "id": 8998,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_030_001"
+        }
+      ]
+    },
+    {
+      "id": 8452,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        8999
+      ],
+      "characterUnitIds": [
+        30
+      ],
+      "talks": [
+        {
+          "id": 8999,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_030_002"
+        }
+      ]
+    },
+    {
+      "id": 8453,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1892
+      ],
+      "talkIds": [
+        9000
+      ],
+      "characterUnitIds": [
+        30
+      ],
+      "talks": [
+        {
+          "id": 9000,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_030_003"
+        }
+      ]
+    },
+    {
+      "id": 8454,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        9001
+      ],
+      "characterUnitIds": [
+        55
+      ],
+      "talks": [
+        {
+          "id": 9001,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_055_001"
+        }
+      ]
+    },
+    {
+      "id": 8455,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1888
+      ],
+      "talkIds": [
+        9002
+      ],
+      "characterUnitIds": [
+        55
+      ],
+      "talks": [
+        {
+          "id": 9002,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_055_002"
+        }
+      ]
+    },
+    {
+      "id": 8456,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        9003
+      ],
+      "characterUnitIds": [
+        55
+      ],
+      "talks": [
+        {
+          "id": 9003,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_055_003"
+        }
+      ]
+    },
+    {
+      "id": 8457,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1887
+      ],
+      "talkIds": [
+        9004
+      ],
+      "characterUnitIds": [
+        31
+      ],
+      "talks": [
+        {
+          "id": 9004,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_031_001"
+        }
+      ]
+    },
+    {
+      "id": 8458,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1889
+      ],
+      "talkIds": [
+        9005
+      ],
+      "characterUnitIds": [
+        31
+      ],
+      "talks": [
+        {
+          "id": 9005,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_031_002"
+        }
+      ]
+    },
+    {
+      "id": 8459,
+      "hasHiddenTalks": false,
+      "fixtureIds": [
+        1890
+      ],
+      "talkIds": [
+        9006
+      ],
+      "characterUnitIds": [
+        31
+      ],
+      "talks": [
+        {
+          "id": 9006,
+          "assetbundleName": "mysekai/talk/scenario/talk",
+          "lua": "mysekai_talk_027icegarden_031_003"
         }
       ]
     }
